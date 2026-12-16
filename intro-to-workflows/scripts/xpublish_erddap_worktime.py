@@ -46,7 +46,7 @@ MILESTONES = {
 # Each starts at the first event that belongs to it.
 U = timezone.utc
 PHASES = [
-    ("Plan and prototype", datetime(2026, 9, 15, 0, 0, tzinfo=U)),         # prototype, backlog #1-#12
+    ("Prototype", datetime(2026, 9, 15, 0, 0, tzinfo=U)),         # prototype, backlog #1-#12
     ("Scaffolding", datetime(2026, 9, 16, 18, 0, tzinfo=U)),               # notes in repo, parity tests (#1)
     ("Build out", datetime(2026, 10, 5, 0, 0, tzinfo=U)),                  # test server, features, plan #32-#37
     ("Audit, then one PR per finding", datetime(2026, 10, 7, 21, 36, tzinfo=U)),  # #50 -> #55-#72

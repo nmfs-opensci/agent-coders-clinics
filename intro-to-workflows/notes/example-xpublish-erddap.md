@@ -58,13 +58,37 @@ Read off the time-ordered list of commits, issues and PRs. Hours use the
 
 | Phase | Dates (UTC) | Work | Commits | What it looked like |
 |---|---|---|---|---|
-| 1 · Plan and prototype | 09-15 | 2.6 h | 10 | A working prototype router and CI in one sitting, then the **backlog written the same evening: issues #1–#12 opened in one minute**, from "verify parity against a real ERDDAP" (#1) to "decide whether tabledap is in scope" (#7) and "settle ownership and citation" (#12). Repo aligned with xpublish-community plugin conventions from day one, because the goal was to donate it. |
+| 1 · Prototype | 09-15 | 2.6 h | 10 | **Does the idea work at all, in the most minimal way?** A prototype router, and CI that ran the real clients (erddapy, rerddap) against it the same night (with `.ncml` added because erddapy ≥ 3.2 needs it). By the end of the evening real ERDDAP client code was talking to the plugin. Then the **backlog: issues #1–#12 opened in one minute**, from "verify parity against a real ERDDAP" (#1) to "decide whether tabledap is in scope" (#7) and "settle ownership and citation" (#12). Repo aligned with xpublish-community plugin conventions from day one, because the goal was to donate it. |
 | 2 · Scaffolding | 09-16 | 3.6 h | 17 | **Notes moved into the repo** (handoff, design notes) on day 2. A written parity plan, then **parity tests against real ERDDAP servers** and the users' own tutorials run against the plugin (#1, PR #15). Copilot review addressed. This test harness is what every later phase leans on. |
 | *(pause)* | 09-17 → 10-04 | 0 | 0 | 18 days with no activity. The handoff let the work restart cold. |
 | 3 · Make the scaffolding work | 10-05 → 10-07 | 8.7 h | 54 | **Prototyping the scaffolding** (Eli's description): getting the whole thing working end to end before taking on all the issues, so the idea was proven before investing a lot of time. Small issue → PR pairs: a Flux-like **test server on AWS** for collaborators (#17), response limits, search, more datasets. A comparison with the other xpublish plugins (#29) produced a **plan as issues #32–#37** (deps, xpublish ≥ 0.5, refactor, tooling, error bodies), shipped one PR each. Per-dataset ERDDAP roots for hosting (#18). |
 | 4 · Audit, then the ordered queue | 10-07 → 10-09 | 13.8 h | 107 | Eli asked the agent to **"Audit the repository and propose work. Do not fix anything"** (#50, with #52 on clients). The audit became **18 issues, #55–#72, opened in one minute**, each with its order, dependencies, "done when" and the model it needs. Then a queue: one branch and one PR each (#74–#97), a handoff PR after each chunk. The largest phase, and where ERDDAP's behaviour was ported from its source and checked on live servers. |
 | 5 · Test-suite review | 10-09 | 1.5 h | 30 | Before the move, a **review of the tests themselves** (#110) → #111–#114: tests that could not fail, duplicates already covered by parity tests, slow fixtures. Fixed and pruned in four PRs. |
 | 6 · Hand over and release | 10-13 → 10-14 | 2.5 h | 17 | After the transfer: URLs, Codecov, Renovate, "what is stable" in the README, Beta classifier, **v0.1.0 on PyPI** through trusted publishing with Eli approving the upload, then the xpublish ecosystem-page PR. |
+
+**Prove it minimally, then slow down (Eli, 2026-12-16).** The key move in
+the workflow: phase 1 made the idea work in the most minimal way possible
+(real client code talking to the plugin by the end of one evening). Only then
+did the work slow down to build the scaffolding, the harness that makes
+solid work possible: notes and handoff in the repo, CI, and tests against
+real ERDDAP servers and the users' own tutorials.
+
+### Eli's part, phase by phase (her words, edited)
+
+- **Prototype.** She described the problem and pointed the agent to
+  xpublish-opendap as a plugin she thought would be similar. They discussed
+  the scope: not an ERDDAP-like UI, but make erddapy work; and not an ERDDAP
+  server. She found examples of code that uses ERDDAP servers, which
+  xpublish-erddap should be able to run.
+- **Scaffolding.** She found the code and tutorials that had to run
+  (erddapy, rerddap, Python). She found how Earthmover ran its Flux server
+  and gave the agent links, so it could infer how Flux worked (it was
+  running a fork of xpublish-opendap). She supplied example Icechunk stores
+  that should be served, and they discussed what to do with stores that
+  would not pass ERDDAP's standards. She set up AWS so the agent could
+  install an xpublish server. She reviewed every action the agent took,
+  approved each approach before work started, and approved the PRs.
+- *(phases 3–5: to be filled in from Eli's account)*
 
 **The queue was ordered.** The key to phase 4 (Eli): the issues said what
 had to be done first, then next. The merge times show it was worked that

@@ -34,8 +34,8 @@ READY = datetime(2026, 10, 10, 0, 0, tzinfo=U)  # end of 2026-10-09 UTC, after P
 # third is renamed per Eli: it was getting the scaffolding working end to end
 # before taking on the issues, to prove the idea first.
 PHASES = [
-    ("Plan and\nprototype", wt.PHASES[0][1], "Scope in my words;\nbacklog #1–#12"),
-    ("Scaffolding", wt.PHASES[1][1], "Real ERDDAP\nservers as the test"),
+    ("Prototype", wt.PHASES[0][1], "Described it; scoped it: make erddapy work"),
+    ("Scaffolding", wt.PHASES[1][1], "Chose what must run and where; approved each step"),
     ("Make the scaffolding work", wt.PHASES[2][1], "Prove the idea before\ninvesting more time"),
     ("Audit, then the ordered queue", wt.PHASES[3][1], "Issues #55–#72 in order; each tick is a PR"),
     ("Test\nreview", wt.PHASES[4][1], "Can each\ntest fail?"),

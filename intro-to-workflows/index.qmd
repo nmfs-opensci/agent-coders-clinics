@@ -10,3 +10,5 @@ reproducible code: planning, directing, and checking the work, rather than
 typing it.
 
 *Lectures and hands-on materials are in preparation.*
+
+The 10-minute [workshop pitch](slides/00-pitch.qmd) gives the overview.

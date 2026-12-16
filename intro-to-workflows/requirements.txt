@@ -1,2 +1,4 @@
 # Figure scripts in scripts/ (rendered decks need only Quarto).
 matplotlib
+# QR code (scripts/fig_qr.py); the talk template uses the same library.
+segno>=1.6

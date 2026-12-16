@@ -61,12 +61,31 @@ ledger, figure table, open items. Started 2026-12-16.
 | Figure | What the reader should see | Script | Status |
 |---|---|---|---|
 | `slides/images/fig_agent_time.png` | most time moves from coding to defining and directing | `scripts/fig_agent_time.py` (from 2026-ioos-hackathon) | runs in a clean venv from `requirements.txt` |
+| `slides/images/qr-workshop.svg` | scan to the workshop page | `scripts/fig_qr.py` | runs in the same venv |
+| `slides/images/snowcrab-1.png` | the store answers a science question: Bering Sea cold pool, 15 July 2010 | none here: copied from 2026-ioos-hackathon `slides/images/`, made by its `examples/01-hycom-snow-crab.ipynb` (reads the published store) | **not reproducible from a script in this repo** |
 
 ## Open items
 
-- Name and link of the agency guidance (not found in this repo or in
-  `~/agent-coders`).
-- Hands-on part: which tool participants use (Copilot, USAI, Antigravity) and
-  for how long.
+- Agency guidance came by email (Eli, 2026-12-16): slides say "our
+  guidance", no citation. Wording of the five practices from
+  `~/claude-config/docs/agent-guards.md`.
+- Hands-on: on the NMFS Openscapes JupyterHub (Claude Code, OpenCode, Codex,
+  Antigravity installed). Which tool is TBD until Eli learns what
+  participants have access to.
 - Pages: needs Settings → Pages → Source "GitHub Actions" before the site
   publishes.
+
+## Pitch deck status (2026-12-16)
+
+`slides/00-pitch.qmd`, 6 slides: title, model vs harness, HYCOM example,
+workflow is the skill (pie), NOAA, join. Eli dropped the "without an agent"
+estimate from the HYCOM slide. Rendered with `quarto render` (no warnings);
+not yet checked in a browser. No PDF made: the template's PDF route is
+headless Chrome, which is unreliable on this hub.
+
+Preview on the hub, from the repo root:
+
+    cd intro-to-workflows
+    quarto preview --no-browser --port 4200
+
+then open `https://<hub>/user/<you>/proxy/4200/slides/00-pitch.html`.

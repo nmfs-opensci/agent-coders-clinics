@@ -7,6 +7,8 @@ author:
     affiliations:
       - name: NOAA Fisheries
 repo: "github.com/nmfs-opensci/agent-coders-clinics"
+# Figure captions link to code under this folder, not the repo root.
+code-base-url: "https://github.com/nmfs-opensci/agent-coders-clinics/blob/main/intro-to-workflows/"
 footer: "[⌂ Workshop home](../index.html) · {{< meta title >}}"
 headings: sans
 date-format: "D MMMM YYYY"

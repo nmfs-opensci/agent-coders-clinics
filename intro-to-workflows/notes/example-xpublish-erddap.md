@@ -102,7 +102,9 @@ came after that.
   agent work them one by one, or several at once when they were
   independent enough. She watched the work, gave direction as needed, and
   answered questions when a decision, often on scope, had to be made.
-- *(phase 5: to be filled in from Eli's account)*
+- **Test review.** She was submitting the plugin to an existing community,
+  and it needed to follow that community's norms. Hence the question in
+  #110 before the move: "are 600+ tests too many?"
 
 **The queue was ordered.** The key to phase 4 (Eli): the issues said what
 had to be done first, then next. The merge times show it was worked that

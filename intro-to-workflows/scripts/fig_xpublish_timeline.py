@@ -38,7 +38,7 @@ PHASES = [
     ("Scaffolding", wt.PHASES[1][1], "Found test cases; defined 'working' and scope"),
     ("Build out the plugin", wt.PHASES[2][1], "Pointed to Flux; set up AWS; gave Icechunk stores"),
     ("Audit, then the ordered queue", wt.PHASES[3][1], "Defined the audit; ordered the fixes; steered"),
-    ("Test\nreview", wt.PHASES[4][1], "Can each\ntest fail?"),
+    ("Test\nreview", wt.PHASES[4][1], "Held the tests to the community's norms"),
 ]
 GAP_AFTER = 1   # the pause comes after phase index 1 (Scaffolding)
 GAP_W = 3.2     # width of the pause, in work-hour units (a drawing choice)

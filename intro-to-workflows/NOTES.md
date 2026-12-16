@@ -91,7 +91,19 @@ Preview on the hub, from the repo root:
 
 then open `https://<hub>/user/<you>/proxy/4200/slides/00-pitch.html`.
 
-## Alternative example: xpublish-erddap (issue #18)
+## Examples (candidates for the pitch and lectures)
+
+Eli is collecting several worked examples, each showing the workflow a
+little differently, and will choose the pitch example later (2026-12-16).
+Keep every one, with its own note, script and figure; none is dropped by
+not being chosen.
+
+| Example | Shows | Note | Figure |
+|---|---|---|---|
+| HYCOM GOFS 3.1 | a skill + staged build (plan, smoke test, scratch, publish) in one afternoon; a science result | (pitch slide 3; numbers in the ledger above) | `snowcrab-1.png` |
+| xpublish-erddap | phases over ~30 h of work; resuming after 18 days from the handoff; an ordered issue queue | `notes/example-xpublish-erddap.md` | `fig_xpublish_timeline.png` |
+
+### xpublish-erddap (issue #18)
 
 `notes/example-xpublish-erddap.md`: about 30 h of work time (estimated from
 timestamps) over 7 active days to "ready to submit" (2026-10-09), five

@@ -30,13 +30,13 @@ OUT = Path(__file__).resolve().parents[1] / "slides" / "images" / "fig_xpublish_
 U = timezone.utc
 READY = datetime(2026, 10, 10, 0, 0, tzinfo=U)  # end of 2026-10-09 UTC, after PR #121
 
-# (name, start, Eli's part). Starts as in xpublish_erddap_worktime.PHASES; the
-# third is renamed per Eli: it was getting the scaffolding working end to end
-# before taking on the issues, to prove the idea first.
+# (name, start, Eli's part). Starts as in xpublish_erddap_worktime.PHASES.
+# Names follow Eli (2026-12-16): scaffolding is the workflow structure and the
+# tests; build out is the plugin itself, on a real server with real stores.
 PHASES = [
     ("Prototype", wt.PHASES[0][1], "Described it; scoped it: make erddapy work"),
-    ("Scaffolding", wt.PHASES[1][1], "Chose what must run and where; approved each step"),
-    ("Make the scaffolding work", wt.PHASES[2][1], "Prove the idea before\ninvesting more time"),
+    ("Scaffolding", wt.PHASES[1][1], "Picked the tutorials to run; agreed the test plan"),
+    ("Build out the plugin", wt.PHASES[2][1], "Pointed to Flux; set up AWS; gave Icechunk stores"),
     ("Audit, then the ordered queue", wt.PHASES[3][1], "Issues #55–#72 in order; each tick is a PR"),
     ("Test\nreview", wt.PHASES[4][1], "Can each\ntest fail?"),
 ]

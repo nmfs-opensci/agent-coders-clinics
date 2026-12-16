@@ -46,6 +46,7 @@ ledger, figure table, open items. Started 2026-12-16.
 | Claim | Evidence | Source | Status |
 |---|---|---|---|
 | GOFS 3.1 reanalysis: 63,341 NetCDF files, 306 TB, now one store that opens in ~1 s | README table; "anonymous open 0.9–1.5 s" | hycom `README.md`; `production-build-2026-09-18.md` | settled |
+| Audit of all 63,341 files in 74–78 s; store built in about 2 min | header scan at 128 threads; skeleton + 22 yearly writes 23:26:22 → 23:28:16 UTC | hycom `production-build-2026-09-18.md` | settled (machine time) |
 | From first commit to published store in one afternoon (~4.5 h) | initial commit 2026-09-18 12:50 PDT; PR #2 (smoke test → production) merged 17:09 PDT | hycom `git log` | settled (elapsed time; not effort) |
 | Full header scan of all 63,341 files in ~75 s; build of 22 years in ~2 min | build note "Times" | `production-build-2026-09-18.md` | settled |
 | Values checked against an independent reader: raw int16 identical to netCDF4 for 30 files (first, last, all 9 experiment boundaries, longest gap, 8 random) | build note | same | settled |
@@ -77,8 +78,9 @@ ledger, figure table, open items. Started 2026-12-16.
 
 ## Pitch deck status (2026-12-16)
 
-`slides/00-pitch.qmd`, 6 slides: title, model vs harness, xpublish-erddap example
-(swapped in for HYCOM by Eli, 2026-12-16; a `.visual` slide with the phase timeline),
+`slides/00-pitch.qmd`, 7 slides: title, model vs harness, xpublish-erddap example (a `.visual`
+slide with the phase timeline), HYCOM example (kept after it by Eli,
+2026-12-16, with machine times: audit 75 s, build 2 min; no timeline),
 workflow is the skill (pie), NOAA, join. No QR code or workshop link
 on the closing slide until the workshop material exists (Eli, 2026-12-16). Eli dropped the "without an agent"
 estimate from the example slide. Rendered with `quarto render` (no warnings);
@@ -101,7 +103,7 @@ not being chosen.
 
 | Example | Shows | Note | Figure |
 |---|---|---|---|
-| HYCOM GOFS 3.1 | a skill + staged build (plan, smoke test, scratch, publish) in one afternoon; a science result | (was pitch slide 3; numbers in the ledger above) | `snowcrab-1.png` |
+| HYCOM GOFS 3.1 | a skill + staged build (plan, smoke test, scratch, publish) in one afternoon; a science result | (pitch slide 4; numbers in the ledger above) | `snowcrab-1.png` |
 | xpublish-erddap | phases over ~30 h of work; resuming after 18 days from the handoff; an ordered issue queue | `notes/example-xpublish-erddap.md` (pitch slide 3 since 2026-12-16) | `fig_xpublish_timeline.png` |
 
 ### xpublish-erddap (issue #18)

@@ -61,6 +61,7 @@ ledger, figure table, open items. Started 2026-12-16.
 | Figure | What the reader should see | Script | Status |
 |---|---|---|---|
 | `slides/images/fig_agent_time.png` | most time moves from coding to defining and directing | `scripts/fig_agent_time.py` (from 2026-ioos-hackathon) | runs in a clean venv from `requirements.txt` |
+| `slides/images/fig_xpublish_timeline.png` | xpublish-erddap: phases on a work-hour axis, the 18-day pause, Eli's part, ~30 h to ready | `scripts/fig_xpublish_timeline.py` (reads `data/xpublish-erddap/`) | runs in the clean venv |
 | `slides/images/snowcrab-1.png` | the store answers a science question: Bering Sea cold pool, 15 July 2010 | none here: copied from 2026-ioos-hackathon `slides/images/`, made by its `examples/01-hycom-snow-crab.ipynb` (reads the published store) | **not reproducible from a script in this repo** |
 
 ## Open items
@@ -92,7 +93,8 @@ then open `https://<hub>/user/<you>/proxy/4200/slides/00-pitch.html`.
 
 ## Alternative example: xpublish-erddap (issue #18)
 
-`notes/example-xpublish-erddap.md`: about 33 h of work time (estimated from
-timestamps) over 9 active days to v0.1.0, six phases, and graphic options.
+`notes/example-xpublish-erddap.md`: about 30 h of work time (estimated from
+timestamps) over 7 active days to "ready to submit" (2026-10-09), five
+phases, and the phase-timeline figure.
 Numbers from `scripts/xpublish_erddap_worktime.py` (stdlib only; `--fetch`
 refreshes `data/xpublish-erddap/` with gh and git).

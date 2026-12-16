@@ -42,37 +42,30 @@ Böckeler, "Harness engineering for coding agent users" (martinfowler.com,
 2026).
 :::
 
-## One afternoon: 306 TB of ocean model output, opened in a second
+## From an idea to a community plugin in 7 days of work {.visual}
 
-:::: {.columns}
-::: {.column width="48%"}
-::: {.stats}
-63,341 files · 306 TB · opens in ~1 s
-:::
-
-- HYCOM reanalysis, 1994–2015, built with a coding agent and a skill
-- **Planned, then tested small, then built:** first commit to published store in about 4.5 hours
-- **Checked, not assumed:** values match an independent reader on 30 files
-- When the skill's advice was wrong for this store, we **measured and wrote it down**
-:::
-::: {.column width="52%"}
-![Bottom temperature, Bering Sea, 15 July 2010, read from the store](images/snowcrab-1.png){fig-alt="Map of HYCOM bottom temperature in the Bering Sea on 15 July 2010, with the 2 degree C cold pool outlined in black and the snow crab box in magenta"}
-:::
-::::
+![Work hours estimated from commit and issue timestamps](images/fig_xpublish_timeline.png){script="scripts/fig_xpublish_timeline.py" fig-alt="Timeline of the xpublish-erddap project on a work-hour axis, from 15 September to 9 October 2026. Six rows: Prototype, 3 hours (described it; scoped it: make erddapy work); Scaffolding, 4 hours (found test cases; defined working and scope); 18 days away, resumed from the handoff; Build out the plugin, 9 hours (pointed to Flux; set up AWS; gave Icechunk stores); Audit, then the ordered queue, 14 hours, with a tick for each finding fixed and merged (defined the audit; ordered the fixes; steered); Test review, 1.5 hours (held the tests to the community's norms). A line marks all tests pass, ready to submit. Total: 7 days, about 30 agent hours, not counting the 18 days away."}
 
 ::: notes
-Two and a half minutes. HYCOM GOFS 3.1 global reanalysis: 63,341 NetCDF
-files, 306 TB, on AWS Open Data. Now one virtual Icechunk store on Source
-Cooperative that opens anonymously in about a second. First commit
-2026-09-18 12:50 Pacific; the PR with the production build merged at 17:09.
-Stages: written plan, local smoke test, scratch store, published store
-validated from its public URL. Raw values identical to netCDF4 for 30 files:
-first, last, all nine experiment boundaries, the longest gap, eight random.
-The skill said open with chunks={}; on a store with millions of chunks that
-costs ~1 GB per operation, so it was measured and the README says so.
-The map is the snow crab demo: the cold pool under 2 °C, straight from the
-store. Sources: ocean-icechunks/hycom README and
-claude/notes/production-build-2026-09-18.md.
+Two and a half minutes. xpublish-erddap is a plugin that lets an xpublish
+server answer the way an ERDDAP griddap server does, so existing erddapy
+and rerddap code works against cloud datasets such as Icechunk stores. It
+is now part of xpublish-community and on PyPI (v0.1.0).
+
+Walk the rows. Speed: first commit 15 Sep, all tests passing on 9 Oct,
+7 days of work and about 30 hours (28–33 h depending on the gap rule;
+estimated from timestamps, not logged). Quality: the tests compare against
+real ERDDAP servers and run the users' own tutorials; an audit turned into
+18 ordered issues, one PR each; 974 tests before the test review.
+Reproducibility: the notes and handoff live in the repo, which is why work
+picked up after 18 days away without loss.
+
+The point to land: prove the idea in the most minimal way first, then slow
+down and build the scaffolding. My part, on the left, is planning,
+scoping, ordering and checking, not writing code.
+
+Sources: notes/example-xpublish-erddap.md (issue #18), xpublish-erddap
+git log, issues and PRs.
 :::
 
 ## The skill to learn is the workflow, not the tool

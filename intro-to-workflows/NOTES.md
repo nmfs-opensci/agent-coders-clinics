@@ -77,10 +77,11 @@ ledger, figure table, open items. Started 2026-12-16.
 
 ## Pitch deck status (2026-12-16)
 
-`slides/00-pitch.qmd`, 6 slides: title, model vs harness, HYCOM example,
+`slides/00-pitch.qmd`, 6 slides: title, model vs harness, xpublish-erddap example
+(swapped in for HYCOM by Eli, 2026-12-16; a `.visual` slide with the phase timeline),
 workflow is the skill (pie), NOAA, join. No QR code or workshop link
 on the closing slide until the workshop material exists (Eli, 2026-12-16). Eli dropped the "without an agent"
-estimate from the HYCOM slide. Rendered with `quarto render` (no warnings);
+estimate from the example slide. Rendered with `quarto render` (no warnings);
 not yet checked in a browser. No PDF made: the template's PDF route is
 headless Chrome, which is unreliable on this hub.
 
@@ -100,8 +101,8 @@ not being chosen.
 
 | Example | Shows | Note | Figure |
 |---|---|---|---|
-| HYCOM GOFS 3.1 | a skill + staged build (plan, smoke test, scratch, publish) in one afternoon; a science result | (pitch slide 3; numbers in the ledger above) | `snowcrab-1.png` |
-| xpublish-erddap | phases over ~30 h of work; resuming after 18 days from the handoff; an ordered issue queue | `notes/example-xpublish-erddap.md` | `fig_xpublish_timeline.png` |
+| HYCOM GOFS 3.1 | a skill + staged build (plan, smoke test, scratch, publish) in one afternoon; a science result | (was pitch slide 3; numbers in the ledger above) | `snowcrab-1.png` |
+| xpublish-erddap | phases over ~30 h of work; resuming after 18 days from the handoff; an ordered issue queue | `notes/example-xpublish-erddap.md` (pitch slide 3 since 2026-12-16) | `fig_xpublish_timeline.png` |
 
 ### xpublish-erddap (issue #18)
 

@@ -93,14 +93,23 @@ came after that.
   would not pass ERDDAP's standards. She set up AWS so the agent could
   install an xpublish server. She reviewed every action the agent took,
   approved each approach before work started, and approved the PRs.
-- *(phases 4–5: to be filled in from Eli's account)*
+- **Audit, then the ordered queue.** The project was working well enough
+  that it was time for a thorough audit for gaps: it would be published as
+  an official plugin, so it needed good QC. She defined the audit (#50:
+  why, what to look at, how to report, "verify by running"), and she
+  decided which findings became issues ("EH decides which become issues").
+  The issues were ordered, each with a definition of done. Then she had the
+  agent work them one by one, or several at once when they were
+  independent enough. She watched the work, gave direction as needed, and
+  answered questions when a decision, often on scope, had to be made.
+- *(phase 5: to be filled in from Eli's account)*
 
 **The queue was ordered.** The key to phase 4 (Eli): the issues said what
 had to be done first, then next. The merge times show it was worked that
 way: #55 → #56 → #57 → #58 → #59, then #78 (found on the way) and #64 (which
 continued it), then #60 → #61 → #62 → #63, #65–#67, #68 and #71, #70, #69.
-The record of Eli's conversations during this phase is thin; the issues and
-their order are the trace of her part.
+Her conversations during this phase are not in the record; the issues,
+their order and the audit request (#50) are the trace of her part.
 
 **Mapping to plan → tasks (scaffolding, build out, testing):** plan is
 phase 1 and recurs. Each later phase starts with a plan written as issues

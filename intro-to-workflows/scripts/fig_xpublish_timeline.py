@@ -37,7 +37,7 @@ PHASES = [
     ("Prototype", wt.PHASES[0][1], "Described it; scoped it: make erddapy work"),
     ("Scaffolding", wt.PHASES[1][1], "Found test cases; defined 'working' and scope"),
     ("Build out the plugin", wt.PHASES[2][1], "Pointed to Flux; set up AWS; gave Icechunk stores"),
-    ("Audit, then the ordered queue", wt.PHASES[3][1], "Issues #55–#72 in order; each tick is a PR"),
+    ("Audit, then the ordered queue", wt.PHASES[3][1], "Defined the audit; ordered the fixes; steered"),
     ("Test\nreview", wt.PHASES[4][1], "Can each\ntest fail?"),
 ]
 GAP_AFTER = 1   # the pause comes after phase index 1 (Scaffolding)
@@ -108,6 +108,10 @@ def main():
         x = work_hours_at(ss, t) + shift(3)
         ax.plot([x, x], [-audit_row - hgt / 2 + 0.05, -audit_row - hgt / 2 + 0.2], color="white", lw=1.2,
                 solid_capstyle="butt")
+    # Key for the ticks, in the gap under the bar; ends before the
+    # test-review row's "1.5 h" label, which sits to the left of its bar.
+    ax.text(x1[3] + shift(3), -audit_row - hgt / 2 - 0.08, "each tick: one finding fixed and merged",
+            ha="right", va="top", fontsize=8, color=MUTED)
 
     at.text(0, 0.85, "Phase, and my part in it", ha="left", va="center", fontsize=9, color=MUTED)
 

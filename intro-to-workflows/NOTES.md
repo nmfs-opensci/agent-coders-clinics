@@ -89,3 +89,10 @@ Preview on the hub, from the repo root:
     quarto preview --no-browser --port 4200
 
 then open `https://<hub>/user/<you>/proxy/4200/slides/00-pitch.html`.
+
+## Alternative example: xpublish-erddap (issue #18)
+
+`notes/example-xpublish-erddap.md`: about 33 h of work time (estimated from
+timestamps) over 9 active days to v0.1.0, six phases, and graphic options.
+Numbers from `scripts/xpublish_erddap_worktime.py` (stdlib only; `--fetch`
+refreshes `data/xpublish-erddap/` with gh and git).

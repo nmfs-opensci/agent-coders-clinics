@@ -71,7 +71,7 @@ def main():
             rows.append(("18 days away", "Resumed from the handoff", b, b + GAP_W, None))
     end = total + GAP_W
 
-    fig, (at, ax) = plt.subplots(1, 2, figsize=(FULL[0], FULL[1] * 1.05), sharey=True,
+    fig, (at, ax) = plt.subplots(1, 2, figsize=(FULL[0], FULL[1] * 1.12), sharey=True,
                                  gridspec_kw={"width_ratios": [1.0, 1.55], "wspace": 0.02})
     for a_ in (at, ax):
         a_.axis("off")
@@ -121,15 +121,26 @@ def main():
     ax.text(end, 0.62, "All tests pass:\nready to submit", ha="right", va="bottom", fontsize=9.5,
             fontweight=600, color=INK, linespacing=1.05)
     ax.text(0, -n + 0.45, "15 Sep", ha="left", va="top", fontsize=9, color=MUTED)
-    ax.text(end, -n + 0.45, f"9 Oct · about {total:.0f} h of work", ha="right", va="top", fontsize=9,
-            color=MUTED)
+    ax.text(end, -n + 0.45, "9 Oct", ha="right", va="top", fontsize=9, color=MUTED)
+
+    # Totals, start to ready. Days are calendar days, 15 Sep to 9 Oct
+    # inclusive, less the pause; hours are the 45-minute-gap estimate.
+    first = ss[0][0].date()
+    last_before = max(b for a, b, _ in ss if b <= PHASES[2][1]).date()
+    pause = (PHASES[2][1].date() - last_before).days - 1
+    days = (READY.date() - first).days - pause
+    y = -n - 0.15
+    at.text(0, y + 0.13, f"{days} days · about {total:.0f} agent hours", ha="left", va="center",
+            fontsize=12, fontweight=700, color=INK)
+    at.text(0, y - 0.22, f"Start to ready, not counting the {pause} days away", ha="left", va="center",
+            fontsize=9, color=INK_SOFT)
 
     at.set_xlim(0, 1)
     ax.set_xlim(-0.2, end + 0.6)
-    ax.set_ylim(-n + 0.1, 1.25)
+    ax.set_ylim(-n - 0.55, 1.25)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUT)
-    print(f"wrote {OUT}; total {total:.1f} work hours to ready")
+    print(f"wrote {OUT}; {days} days ({pause}-day pause excluded), {total:.1f} work hours to ready")
 
 
 if __name__ == "__main__":

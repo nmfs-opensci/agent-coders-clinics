@@ -133,8 +133,12 @@ thing from day 2.
 `scripts/fig_xpublish_timeline.py` (Eli chose the phase timeline,
 2026-12-16). A staircase, one row per phase on a work-hour axis, with the
 18-day pause drawn as a fixed-width hatched row ("Resumed from the
-handoff"), and a vertical line at "All tests pass: ready to submit, about
-30 h of work". The left column gives each phase and Eli's part in it, which
+handoff"), and a vertical line at "All tests pass: ready to submit". Under the
+rows, the totals Eli asked for: "7 days · about 30 agent hours", start to
+ready, not counting the 18 days away (25 calendar days, 15 Sep to 9 Oct
+inclusive, less the pause; equal to the 7 active days). "Agent hours" is
+Eli's term for the session-time estimate above: time when the work was
+active, with her steering, not the agent's compute time. The left column gives each phase and Eli's part in it, which
 is how her work appears. White ticks in the audit bar are the PRs that
 closed audit issues, at their merge times. A first draft with all phases on
 one bar was dropped: three phases are under 4 h wide and their labels

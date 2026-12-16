@@ -1,0 +1,12 @@
+/* Code blocks hug their code: never stretch a code box to fill the slide. */
+.reveal .slides section div.sourceCode,
+.reveal .slides section pre,
+.reveal .slides section pre code {
+  height: auto !important;
+  min-height: 0 !important;
+  flex: none !important;
+}
+
+/* Show the footer (with its Home link) on the title slide too; the talk
+   theme hides it there. */
+.reveal-viewport.talk-titlepage .reveal .footer { display: block !important; }

@@ -59,7 +59,7 @@ Read off the time-ordered list of commits, issues and PRs. Hours use the
 | Phase | Dates (UTC) | Work | Commits | What it looked like |
 |---|---|---|---|---|
 | 1 · Prototype | 09-15 | 2.6 h | 10 | **Does the idea work at all, in the most minimal way?** A prototype router, and CI that ran the real clients (erddapy, rerddap) against it the same night (with `.ncml` added because erddapy ≥ 3.2 needs it). By the end of the evening real ERDDAP client code was talking to the plugin. Then the **backlog: issues #1–#12 opened in one minute**, from "verify parity against a real ERDDAP" (#1) to "decide whether tabledap is in scope" (#7) and "settle ownership and citation" (#12). Repo aligned with xpublish-community plugin conventions from day one, because the goal was to donate it. |
-| 2 · Scaffolding | 09-16 | 3.6 h | 17 | **The workflow structure and the tests.** Notes and handoff moved into the repo on day 2; pre-commit and CI cleaned up. A written parity plan (agreed with Eli), then **parity tests against real ERDDAP servers** and **the users' own tutorials run against the plugin** (#1, PR #15). Running them at once found differences (float32, attribute order, ties, fill values, `.nc` subsets), fixed the same day. Copilot review addressed. This harness is what every later phase leans on, and the notes are what let work resume after the pause. |
+| 2 · Scaffolding | 09-16 | 3.6 h | 17 | **The workflow structure and the tests.** Notes and handoff moved into the repo on day 2 (Eli's standard agent setup); pre-commit and CI cleaned up. A written parity plan (agreed with Eli), then **parity tests against real ERDDAP servers** and **the users' own tutorials run against the plugin** (#1, PR #15). Running them at once found differences (float32, attribute order, ties, fill values, `.nc` subsets), fixed the same day. Copilot review addressed. This harness is what every later phase leans on, and the notes are what let work resume after the pause. |
 | *(pause)* | 09-17 → 10-04 | 0 | 0 | 18 days with no activity. The handoff let the work restart cold. |
 | 3 · Build out the plugin | 10-05 → 10-07 | 8.7 h | 54 | **The plugin built out on a real deployment.** A Flux-like **test server on AWS** (#17), modelled on how Earthmover runs Flux (a fork of xpublish-opendap), serving the ocean-icechunks stores; per-dataset ERDDAP roots for hosting (#18); response limits, search, more datasets. A comparison with the other xpublish plugins (#29) produced a **plan as issues #32–#37** (deps, xpublish ≥ 0.5, refactor, tooling, error bodies), shipped one PR each. Small issue → PR pairs throughout. |
 | 4 · Audit, then the ordered queue | 10-07 → 10-09 | 13.8 h | 107 | Eli asked the agent to **"Audit the repository and propose work. Do not fix anything"** (#50, with #52 on clients). The audit became **18 issues, #55–#72, opened in one minute**, each with its order, dependencies, "done when" and the model it needs. Then a queue: one branch and one PR each (#74–#97), a handoff PR after each chunk. The largest phase, and where ERDDAP's behaviour was ported from its source and checked on live servers. |
@@ -81,10 +81,11 @@ came after that.
   the scope: not an ERDDAP-like UI, but make erddapy work; and not an ERDDAP
   server. She found examples of code that uses ERDDAP servers, which
   xpublish-erddap should be able to run.
-- **Scaffolding.** She found the code and tutorials that had to run
-  against the plugin (erddapy, rerddap, Python). *Draft, from the record:
-  she agreed the parity plan and its definition of done (#1). To confirm
-  with Eli.*
+- **Scaffolding.** She found the test cases: the code and tutorials
+  (erddapy, rerddap, Python) that had to run against the plugin. She and the
+  agent discussed the test plan, the definition of working, and the scope
+  of the project. Moving the notes and handoff into the repo was not a
+  decision for this project: it is the standard setup for her agent.
 - **Build out the plugin.** She found how Earthmover ran its Flux server
   and gave the agent links, so it could infer how Flux worked (it was
   running a fork of xpublish-opendap). She supplied example Icechunk stores

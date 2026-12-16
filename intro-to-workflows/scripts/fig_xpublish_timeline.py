@@ -35,7 +35,7 @@ READY = datetime(2026, 10, 10, 0, 0, tzinfo=U)  # end of 2026-10-09 UTC, after P
 # tests; build out is the plugin itself, on a real server with real stores.
 PHASES = [
     ("Prototype", wt.PHASES[0][1], "Described it; scoped it: make erddapy work"),
-    ("Scaffolding", wt.PHASES[1][1], "Picked the tutorials to run; agreed the test plan"),
+    ("Scaffolding", wt.PHASES[1][1], "Found test cases; defined 'working' and scope"),
     ("Build out the plugin", wt.PHASES[2][1], "Pointed to Flux; set up AWS; gave Icechunk stores"),
     ("Audit, then the ordered queue", wt.PHASES[3][1], "Issues #55–#72 in order; each tick is a PR"),
     ("Test\nreview", wt.PHASES[4][1], "Can each\ntest fail?"),

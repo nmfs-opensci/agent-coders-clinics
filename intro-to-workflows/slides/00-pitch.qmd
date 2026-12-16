@@ -1,10 +1,6 @@
 ---
 title: "Intro to agentic workflows"
 subtitle: "A 2-hour workshop for NOAA scientists"
-# The closing slide's QR code and link point to the workshop page, not the
-# repo; fig_qr.py makes the image.
-repo: "https://nmfs-opensci.github.io/agent-coders-clinics/intro-to-workflows/"
-qr-file: images/qr-workshop.svg
 ---
 
 ## A coding agent is a model inside a harness
@@ -133,6 +129,3 @@ parts are enforced by the tool and which are habits.
 
 - Claude Code, OpenCode, Codex and Antigravity are already installed there
 - No coding-agent experience needed
-
-::: {.qr}
-:::

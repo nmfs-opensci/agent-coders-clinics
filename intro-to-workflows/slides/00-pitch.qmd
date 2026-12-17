@@ -5,20 +5,20 @@ subtitle: "A 2-hour workshop for NOAA scientists"
 
 ## A coding agent is a model inside a harness
 
-:::: {.columns}
-::: {.column width="33%"}
+:::: {.columns .spaced}
+::: {.column width="30%"}
 **Chat box**
 
 You paste code in, copy the answer out, and run it yourself.
 The model never sees your project.
 :::
-::: {.column width="33%"}
+::: {.column width="30%"}
 **Vibe coding**
 
 The agent writes; you accept everything and never read it.
 Its inventor meant it for throwaway projects.
 :::
-::: {.column width="34%"}
+::: {.column .boxed width="34%"}
 **Agentic workflow**
 
 The agent reads, runs and writes in your repository.
@@ -106,7 +106,7 @@ reproducible: plans and decisions are written down in the repo, every step
 is tested, and the next person (or agent) can pick up where you left off.
 :::
 
-## Example: From an idea to a community plugin in 7 days of work {.visual}
+## Example: From an idea to an xpublish-erddap plugin in 7 days of work {.visual}
 
 ![Work hours estimated from commit and issue timestamps](images/fig_xpublish_timeline.png){script="scripts/fig_xpublish_timeline.py" fig-alt="Timeline of the xpublish-erddap project on a work-hour axis, from 15 September to 9 October 2026. Six rows: Minimal example, 3 hours (will the idea work at all?); Plan the work, 4 hours (what to build, how the agent will work and test); 18 days away, resumed from the handoff; Build out, 9 hours (a fuller prototype, on a real server); Code audit, 14 hours (the agent finds what to fix; fixes run in order), with a tick for each finding fixed and merged; Test and review, 1.5 hours (against the norms of the community it joins). A line marks all tests pass, ready to submit. Total: 7 days, about 30 agent hours, not counting the 18 days away."}
 
@@ -135,12 +135,12 @@ Sources: notes/example-xpublish-erddap.md (issue #18), xpublish-erddap
 git log, issues and PRs.
 :::
 
-## Workshop plan
+## Workshop topics
 
 1. Intro to the basic agentic coding workflow: the plan, task, handoff cycle.
 2. How to use Git in this workflow.
 3. Recording your workflow and creating reproducible workflows.
-4. Creating skills.
+4. Creating skills and teaching the agent how you want to work.
 5. Hands on practice in our NMFS workshop JupyterHub.
 
 - Claude Code, OpenCode, Codex and Antigravity are already installed there
@@ -155,7 +155,7 @@ git log, issues and PRs.
   checking dependencies, sandboxing, and keeping credentials out
 
 ::: {.takeaway}
-In the workshop, I will cover both how I implement the guidance but also practical tips on how to do code reviews, work reviews, and sandboxing.
+In the workshop, I will cover both how I implement the guidance but also practical tips on how to do code reviews, work reviews, sandboxing, and main branch protection.
 :::
 
 ::: notes

@@ -1,0 +1,7 @@
+phase,start_utc,last_day_utc,active_days,work_hours_gap45,commits
+Minimal example,2026-09-15,2026-09-16,2,2.6,10
+Plan the work,2026-09-16,2026-09-16,1,3.6,17
+Build out,2026-10-05,2026-10-07,3,8.7,54
+Code audit,2026-10-07,2026-10-09,3,13.8,107
+Test and review,2026-10-09,2026-10-09,1,1.5,30
+Hand over and release,2026-10-13,2026-10-14,2,2.5,17

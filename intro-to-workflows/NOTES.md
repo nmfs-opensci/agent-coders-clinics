@@ -46,6 +46,7 @@ ledger, figure table, open items. Started 2026-12-16.
 | Claim | Evidence | Source | Status |
 |---|---|---|---|
 | GOFS 3.1 reanalysis: 63,341 NetCDF files, 306 TB, now one store that opens in ~1 s | README table; "anonymous open 0.9–1.5 s" | hycom `README.md`; `production-build-2026-09-18.md` | settled |
+| Audit of all 63,341 files in 74–78 s; store built in about 2 min | header scan at 128 threads; skeleton + 22 yearly writes 23:26:22 → 23:28:16 UTC | hycom `production-build-2026-09-18.md` | settled (machine time) |
 | From first commit to published store in one afternoon (~4.5 h) | initial commit 2026-09-18 12:50 PDT; PR #2 (smoke test → production) merged 17:09 PDT | hycom `git log` | settled (elapsed time; not effort) |
 | Full header scan of all 63,341 files in ~75 s; build of 22 years in ~2 min | build note "Times" | `production-build-2026-09-18.md` | settled |
 | Values checked against an independent reader: raw int16 identical to netCDF4 for 30 files (first, last, all 9 experiment boundaries, longest gap, 8 random) | build note | same | settled |
@@ -61,6 +62,7 @@ ledger, figure table, open items. Started 2026-12-16.
 | Figure | What the reader should see | Script | Status |
 |---|---|---|---|
 | `slides/images/fig_agent_time.png` | most time moves from coding to defining and directing | `scripts/fig_agent_time.py` (from 2026-ioos-hackathon) | runs in a clean venv from `requirements.txt` |
+| `slides/images/fig_xpublish_timeline.png` | xpublish-erddap: phases on a work-hour axis, the 18-day pause, Eli's part, ~30 h to ready | `scripts/fig_xpublish_timeline.py` (reads `data/xpublish-erddap/`) | runs in the clean venv |
 | `slides/images/snowcrab-1.png` | the store answers a science question: Bering Sea cold pool, 15 July 2010 | none here: copied from 2026-ioos-hackathon `slides/images/`, made by its `examples/01-hycom-snow-crab.ipynb` (reads the published store) | **not reproducible from a script in this repo** |
 
 ## Open items
@@ -76,10 +78,12 @@ ledger, figure table, open items. Started 2026-12-16.
 
 ## Pitch deck status (2026-12-16)
 
-`slides/00-pitch.qmd`, 6 slides: title, model vs harness, HYCOM example,
+`slides/00-pitch.qmd`, 7 slides: title, model vs harness, xpublish-erddap example (a `.visual`
+slide with the phase timeline), HYCOM example (kept after it by Eli,
+2026-12-16, with machine times: audit 75 s, build 2 min; no timeline),
 workflow is the skill (pie), NOAA, join. No QR code or workshop link
 on the closing slide until the workshop material exists (Eli, 2026-12-16). Eli dropped the "without an agent"
-estimate from the HYCOM slide. Rendered with `quarto render` (no warnings);
+estimate from the example slide. Rendered with `quarto render` (no warnings);
 not yet checked in a browser. No PDF made: the template's PDF route is
 headless Chrome, which is unreliable on this hub.
 
@@ -89,3 +93,23 @@ Preview on the hub, from the repo root:
     quarto preview --no-browser --port 4200
 
 then open `https://<hub>/user/<you>/proxy/4200/slides/00-pitch.html`.
+
+## Examples (candidates for the pitch and lectures)
+
+Eli is collecting several worked examples, each showing the workflow a
+little differently, and will choose the pitch example later (2026-12-16).
+Keep every one, with its own note, script and figure; none is dropped by
+not being chosen.
+
+| Example | Shows | Note | Figure |
+|---|---|---|---|
+| HYCOM GOFS 3.1 | a skill + staged build (plan, smoke test, scratch, publish) in one afternoon; a science result | (pitch slide 4; numbers in the ledger above) | `snowcrab-1.png` |
+| xpublish-erddap | phases over ~30 h of work; resuming after 18 days from the handoff; an ordered issue queue | `notes/example-xpublish-erddap.md` (pitch slide 3 since 2026-12-16) | `fig_xpublish_timeline.png` |
+
+### xpublish-erddap (issue #18)
+
+`notes/example-xpublish-erddap.md`: about 30 h of work time (estimated from
+timestamps) over 7 active days to "ready to submit" (2026-10-09), five
+phases, and the phase-timeline figure.
+Numbers from `scripts/xpublish_erddap_worktime.py` (stdlib only; `--fetch`
+refreshes `data/xpublish-erddap/` with gh and git).

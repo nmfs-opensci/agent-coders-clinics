@@ -23,6 +23,7 @@ Its inventor meant it for throwaway projects.
 
 The agent reads, runs and writes in your repository.
 **You plan, direct and check.**
+This is the workflow for work.
 :::
 ::::
 
@@ -42,7 +43,7 @@ Böckeler, "Harness engineering for coding agent users" (martinfowler.com,
 2026).
 :::
 
-## One afternoon: 306 TB of ocean model output, opened in a second
+## One afternoon of work: a 306 TB ocean model dataset that opens in a second
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -50,10 +51,9 @@ Böckeler, "Harness engineering for coding agent users" (martinfowler.com,
 63,341 files · audited in 75 s · built in 2 min
 :::
 
-- HYCOM reanalysis, 1994–2015, 306 TB, built with a coding agent and a skill; the store opens in ~1 s
-- **Audited, not assumed:** every file's header checked in 75 s; values match an independent reader on 30 files
-- **Planned, then tested small, then built:** first commit to published store in about 4.5 hours
-- When the skill's advice was wrong for this store, we **measured and wrote it down**
+- HYCOM reanalysis, 1994–2015, 306 TB, icechunk (cloud-optimized dataset) built with a coding agent and a skill; the store opens in ~1 s
+- **Audit** every file and all metadata for errors or inconsistencies -- in minutes 
+- **Build the icechunk** Use a staged approach. Plan, small smoke-test, then build full dataset: first commit to published store in about 4.5 hours
 :::
 ::: {.column width="52%"}
 ![Bottom temperature, Bering Sea, 15 July 2010, read from the store](images/snowcrab-1.png){fig-alt="Map of HYCOM bottom temperature in the Bering Sea on 15 July 2010, with the 2 degree C cold pool outlined in black and the snow crab box in magenta"}
@@ -80,22 +80,22 @@ store. Sources: ocean-icechunks/hycom README and
 claude/notes/production-build-2026-09-18.md.
 :::
 
-## The skill to learn is the workflow, not the tool
+## Working with an agent requires learning a new workflow
 
 :::: {.columns}
 ::: {.column width="55%"}
-![My estimate, not a measurement](images/fig_agent_time.png){script="scripts/fig_agent_time.py" fig-alt="Two pie charts. Without an agent: 80% writing and debugging code, 20% defining the task and approach. With an agent: 50% defining the task and approach, 35% directing and refining the work, 15% reviewing code and text, and no time writing code."}
+![](images/fig_agent_time.png){script="scripts/fig_agent_time.py" fig-alt="Two pie charts. Without an agent: 80% writing and debugging code, 20% defining the task and approach. With an agent: 50% defining the task and approach, 35% directing and refining the work, 15% reviewing code and text, and no time writing code."}
 :::
 ::: {.column width="45%"}
 1. Plan before any code
 2. One small task at a time
-3. Check by running it
-4. Write a handoff, then clear
+3. Write a handoff, then clear
+4. Build up from small to large, methodically
 :::
 ::::
 
 ::: {.takeaway}
-You become the project manager. That is a skill, and it can be taught.
+You become the project manager. That is a new skill.
 :::
 
 ::: notes
@@ -106,7 +106,7 @@ reproducible: plans and decisions are written down in the repo, every step
 is tested, and the next person (or agent) can pick up where you left off.
 :::
 
-## From an idea to a community plugin in 7 days of work {.visual}
+## Example: From an idea to a community plugin in 7 days of work {.visual}
 
 ![Work hours estimated from commit and issue timestamps](images/fig_xpublish_timeline.png){script="scripts/fig_xpublish_timeline.py" fig-alt="Timeline of the xpublish-erddap project on a work-hour axis, from 15 September to 9 October 2026. Six rows: Minimal example, 3 hours (will the idea work at all?); Plan the work, 4 hours (what to build, how the agent will work and test); 18 days away, resumed from the handoff; Build out, 9 hours (a fuller prototype, on a real server); Code audit, 14 hours (the agent finds what to fix; fixes run in order), with a tick for each finding fixed and merged; Test and review, 1.5 hours (against the norms of the community it joins). A line marks all tests pass, ready to submit. Total: 7 days, about 30 agent hours, not counting the 18 days away."}
 
@@ -135,17 +135,27 @@ Sources: notes/example-xpublish-erddap.md (issue #18), xpublish-erddap
 git log, issues and PRs.
 :::
 
+## Workshop plan
+
+1. Intro to the basic agentic coding workflow: the plan, task, handoff cycle.
+2. How to use Git in this workflow.
+3. Recording your workflow and creating reproducible workflows.
+4. Creating skills.
+5. Hands on practice in our NMFS workshop JupyterHub.
+
+- Claude Code, OpenCode, Codex and Antigravity are already installed there
+- No coding-agent experience needed
+- Intended for those who code. Current workshops are scientist focused but applicable to all coders.
+
 ## Agentic coding at NOAA
 
-- **Only through an approved pilot.** At NMFS: **GitHub Copilot** (all
-  approved models), **USAI** (several models), **Antigravity** (Gemini only)
+- At NOAA Fisheries, we have **GitHub Copilot** (suite of models), **USAI** (suite of models), **Antigravity** (Gemini only)
 - **Models:** most are approved; DeepSeek, Grok and a few others are not
 - **Our guidance** sets five practices: attribution, intent and expert review,
   checking dependencies, sandboxing, and keeping credentials out
 
 ::: {.takeaway}
-In the workshop: what the rules say, how I comply, and how to code safely with
-an agent.
+In the workshop, I will cover both how I implement the guidance but also practical tips on how to do code reviews, work reviews, and sandboxing.
 :::
 
 ::: notes
@@ -157,9 +167,3 @@ under control. In the workshop I show how my setup meets each one, which
 parts are enforced by the tool and which are habits.
 :::
 
-## Join the workshop {.dark .closing}
-
-[Two hours: lectures, then hands-on on our JupyterHub]{.lead}
-
-- Claude Code, OpenCode, Codex and Antigravity are already installed there
-- No coding-agent experience needed

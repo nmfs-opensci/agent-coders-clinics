@@ -46,11 +46,11 @@ MILESTONES = {
 # Each starts at the first event that belongs to it.
 U = timezone.utc
 PHASES = [
-    ("Prototype", datetime(2026, 9, 15, 0, 0, tzinfo=U)),         # prototype, backlog #1-#12
-    ("Scaffolding", datetime(2026, 9, 16, 18, 0, tzinfo=U)),               # workflow structure (notes, CI) and parity tests (#1)
-    ("Build out the plugin", datetime(2026, 10, 5, 0, 0, tzinfo=U)),                  # test server, features, plan #32-#37
-    ("Audit, then one PR per finding", datetime(2026, 10, 7, 21, 36, tzinfo=U)),  # #50 -> #55-#72
-    ("Test-suite review", datetime(2026, 10, 9, 20, 29, tzinfo=U)),        # #110 -> #111-#114
+    ("Minimal example", datetime(2026, 9, 15, 0, 0, tzinfo=U)),         # prototype, backlog #1-#12
+    ("Plan the work", datetime(2026, 9, 16, 18, 0, tzinfo=U)),               # workflow structure (notes, CI) and parity tests (#1)
+    ("Build out", datetime(2026, 10, 5, 0, 0, tzinfo=U)),                  # test server, features, plan #32-#37
+    ("Code audit", datetime(2026, 10, 7, 21, 36, tzinfo=U)),  # #50 -> #55-#72
+    ("Test and review", datetime(2026, 10, 9, 20, 29, tzinfo=U)),        # #110 -> #111-#114
     ("Hand over and release", datetime(2026, 10, 13, 0, 0, tzinfo=U)),     # transfer, v0.1.0, xpublish#361
 ]
 PHASE_END = datetime(2026, 10, 14, 1, 9, tzinfo=U)

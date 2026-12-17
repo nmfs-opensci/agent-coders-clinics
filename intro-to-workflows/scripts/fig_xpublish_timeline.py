@@ -1,5 +1,5 @@
 """xpublish-erddap from first commit to "ready to submit": the phases on a
-work-time axis, with the 18-day pause shown, and Eli's part in each phase.
+work-time axis, with the 18-day pause shown, and what each phase was for.
 
 Issue #18. Work time and phases come from xpublish_erddap_worktime.py
 (sessions split at 45-minute gaps; see notes/example-xpublish-erddap.md).
@@ -30,15 +30,15 @@ OUT = Path(__file__).resolve().parents[1] / "slides" / "images" / "fig_xpublish_
 U = timezone.utc
 READY = datetime(2026, 10, 10, 0, 0, tzinfo=U)  # end of 2026-10-09 UTC, after PR #121
 
-# (name, start, Eli's part). Starts as in xpublish_erddap_worktime.PHASES.
-# Names follow Eli (2026-12-16): scaffolding is the workflow structure and the
-# tests; build out is the plugin itself, on a real server with real stores.
+# (name, start, what the phase was for). Starts as in
+# xpublish_erddap_worktime.PHASES. Names and descriptions are Eli's
+# (2026-12-17); her own part in each phase is in the example note, not here.
 PHASES = [
-    ("Prototype", wt.PHASES[0][1], "Described it; scoped it: make erddapy work"),
-    ("Scaffolding", wt.PHASES[1][1], "Found test cases; defined 'working' and scope"),
-    ("Build out the plugin", wt.PHASES[2][1], "Pointed to Flux; set up AWS; gave Icechunk stores"),
-    ("Audit, then the ordered queue", wt.PHASES[3][1], "Defined the audit; ordered the fixes; steered"),
-    ("Test\nreview", wt.PHASES[4][1], "Held the tests to the community's norms"),
+    ("Minimal example", wt.PHASES[0][1], "Will the idea work at all?"),
+    ("Plan the work", wt.PHASES[1][1], "What to build, how the agent will work and test"),
+    ("Build out", wt.PHASES[2][1], "A fuller prototype, on a real server"),
+    ("Code audit", wt.PHASES[3][1], "The agent finds what to fix; fixes run in order"),
+    ("Test and review", wt.PHASES[4][1], "Against the norms of the community it joins"),
 ]
 GAP_AFTER = 1   # the pause comes after phase index 1 (Scaffolding)
 GAP_W = 3.2     # width of the pause, in work-hour units (a drawing choice)
@@ -113,7 +113,7 @@ def main():
     ax.text(x1[3] + shift(3), -audit_row - hgt / 2 - 0.08, "each tick: one finding fixed and merged",
             ha="right", va="top", fontsize=8, color=MUTED)
 
-    at.text(0, 0.85, "Phase, and my part in it", ha="left", va="center", fontsize=9, color=MUTED)
+    at.text(0, 0.85, "Phase, and what it was for", ha="left", va="center", fontsize=9, color=MUTED)
 
     # Ready to submit.
     n = len(rows)

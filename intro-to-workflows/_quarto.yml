@@ -1,0 +1,44 @@
+# Workshop site: a landing page plus one talk-revealjs deck per lecture in
+# slides/ (see slides/_metadata.yml). A website, not a book, because Quarto's
+# book type cannot render revealjs chapters. Published by
+# .github/workflows/intro-to-workflows.yml to
+# https://nmfs-opensci.github.io/agent-coders-clinics/intro-to-workflows/
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - slides/*.qmd
+
+website:
+  title: "Intro to agentic workflows"
+  site-url: https://nmfs-opensci.github.io/agent-coders-clinics/intro-to-workflows
+  repo-url: https://github.com/nmfs-opensci/agent-coders-clinics
+  repo-subdir: intro-to-workflows
+  repo-actions: [source, issue]
+  page-navigation: true
+  navbar:
+    background: primary
+    search: true
+    right:
+      - icon: github
+        href: https://github.com/nmfs-opensci/agent-coders-clinics
+        text: "repo"
+  sidebar:
+    - id: home
+      style: docked
+      collapse-level: 1
+      pinned: true
+      align: left
+      contents:
+        - href: index.qmd
+          text: Home
+        - href: slides/00-pitch.qmd
+          text: "Workshop pitch"
+        - section: Lectures
+          contents: []
+
+format:
+  html:
+    theme: cosmo
+    toc: true

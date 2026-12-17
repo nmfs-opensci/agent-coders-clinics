@@ -1,0 +1,169 @@
+---
+title: "Intro to agentic workflows"
+subtitle: "A 2-hour workshop for NOAA scientists"
+---
+
+## A coding agent is a model inside a harness
+
+:::: {.columns}
+::: {.column width="33%"}
+**Chat box**
+
+You paste code in, copy the answer out, and run it yourself.
+The model never sees your project.
+:::
+::: {.column width="33%"}
+**Vibe coding**
+
+The agent writes; you accept everything and never read it.
+Its inventor meant it for throwaway projects.
+:::
+::: {.column width="34%"}
+**Agentic workflow**
+
+The agent reads, runs and writes in your repository.
+**You plan, direct and check.**
+This is the workflow for work.
+:::
+::::
+
+::: {.takeaway}
+The **model** (Claude, Gemini, GPT) writes text. The **harness** (Claude Code,
+Copilot, Antigravity) gives it your files, a terminal and rules, and asks you
+before it acts.
+:::
+
+::: notes
+Two minutes. Most people's picture of AI coding is the chat box. Vibe coding
+is Karpathy's term (February 2025): "forget that the code even exists". He
+scoped it to throwaway weekend projects. The workshop is about the third
+column. The harness matters as much as the model: same model, different
+harness, different results. Sources: Karpathy's post via Simon Willison;
+Böckeler, "Harness engineering for coding agent users" (martinfowler.com,
+2026).
+:::
+
+## One afternoon of work: a 306 TB ocean model dataset that opens in a second
+
+:::: {.columns}
+::: {.column width="48%"}
+::: {.stats}
+63,341 files · audited in 75 s · built in 2 min
+:::
+
+- HYCOM reanalysis, 1994–2015, 306 TB, icechunk (cloud-optimized dataset) built with a coding agent and a skill; the store opens in ~1 s
+- **Audit** every file and all metadata for errors or inconsistencies -- in minutes 
+- **Build the icechunk** Use a staged approach. Plan, small smoke-test, then build full dataset: first commit to published store in about 4.5 hours
+:::
+::: {.column width="52%"}
+![Bottom temperature, Bering Sea, 15 July 2010, read from the store](images/snowcrab-1.png){fig-alt="Map of HYCOM bottom temperature in the Bering Sea on 15 July 2010, with the 2 degree C cold pool outlined in black and the snow crab box in magenta"}
+:::
+::::
+
+::: notes
+A minute and a half. HYCOM GOFS 3.1 global reanalysis: 63,341 NetCDF
+files, 306 TB, on AWS Open Data. Now one virtual Icechunk store on Source
+Cooperative that opens anonymously in about a second. First commit
+2026-09-18 12:50 Pacific; the PR with the production build merged at 17:09.
+Stages: written plan, local smoke test, scratch store, published store
+validated from its public URL. Machine times from the production build:
+listing the bucket 12 s; the audit, a header scan of all 63,341 files at
+128 threads, 74–78 s (one schema, two header layouts, times match the
+filenames); the store itself, skeleton plus 22 yearly writes, about 2 min;
+the value check on 30 files 239 s. The 4.5 hours is elapsed time, mostly
+planning, testing small and checking, not waiting on the machine. Raw values identical to netCDF4 for 30 files:
+first, last, all nine experiment boundaries, the longest gap, eight random.
+The skill said open with chunks={}; on a store with millions of chunks that
+costs ~1 GB per operation, so it was measured and the README says so.
+The map is the snow crab demo: the cold pool under 2 °C, straight from the
+store. Sources: ocean-icechunks/hycom README and
+claude/notes/production-build-2026-09-18.md.
+:::
+
+## Working with an agent requires learning a new workflow
+
+:::: {.columns}
+::: {.column width="55%"}
+![](images/fig_agent_time.png){script="scripts/fig_agent_time.py" fig-alt="Two pie charts. Without an agent: 80% writing and debugging code, 20% defining the task and approach. With an agent: 50% defining the task and approach, 35% directing and refining the work, 15% reviewing code and text, and no time writing code."}
+:::
+::: {.column width="45%"}
+1. Plan before any code
+2. One small task at a time
+3. Write a handoff, then clear
+4. Build up from small to large, methodically
+:::
+::::
+
+::: {.takeaway}
+You become the project manager. That is a new skill.
+:::
+
+::: notes
+Two minutes. My own rough estimate. I barely write code now; my time goes
+to defining the task, directing, and reviewing. The loop on the right is
+what the workshop teaches. It is also what makes the code better and more
+reproducible: plans and decisions are written down in the repo, every step
+is tested, and the next person (or agent) can pick up where you left off.
+:::
+
+## Example: From an idea to a community plugin in 7 days of work {.visual}
+
+![Work hours estimated from commit and issue timestamps](images/fig_xpublish_timeline.png){script="scripts/fig_xpublish_timeline.py" fig-alt="Timeline of the xpublish-erddap project on a work-hour axis, from 15 September to 9 October 2026. Six rows: Minimal example, 3 hours (will the idea work at all?); Plan the work, 4 hours (what to build, how the agent will work and test); 18 days away, resumed from the handoff; Build out, 9 hours (a fuller prototype, on a real server); Code audit, 14 hours (the agent finds what to fix; fixes run in order), with a tick for each finding fixed and merged; Test and review, 1.5 hours (against the norms of the community it joins). A line marks all tests pass, ready to submit. Total: 7 days, about 30 agent hours, not counting the 18 days away."}
+
+::: notes
+Two minutes. xpublish-erddap is a plugin that lets an xpublish
+server answer the way an ERDDAP griddap server does, so existing erddapy
+and rerddap code works against cloud datasets such as Icechunk stores. It
+is now part of xpublish-community and on PyPI (v0.1.0).
+
+Walk the rows. Speed: first commit 15 Sep, all tests passing on 9 Oct,
+7 days of work and about 30 hours (28–33 h depending on the gap rule;
+estimated from timestamps, not logged). Quality: the tests compare against
+real ERDDAP servers and run the users' own tutorials; an audit turned into
+18 ordered issues, one PR each; 974 tests before the test review.
+Reproducibility: the notes and handoff live in the repo, which is why work
+picked up after 18 days away without loss.
+
+Walk the phases on the left: a minimal example to see whether the idea
+works at all; then slow down and plan the work, including how the agent
+will work and test; build out a fuller prototype; a thorough code audit,
+where the agent is critical, and the fixes it found, in order; then test
+and review against the norms of the community it was contributed to. This
+is the loop from the previous slide, at project scale.
+
+Sources: notes/example-xpublish-erddap.md (issue #18), xpublish-erddap
+git log, issues and PRs.
+:::
+
+## Workshop plan
+
+1. Intro to the basic agentic coding workflow: the plan, task, handoff cycle.
+2. How to use Git in this workflow.
+3. Recording your workflow and creating reproducible workflows.
+4. Creating skills.
+5. Hands on practice in our NMFS workshop JupyterHub.
+
+- Claude Code, OpenCode, Codex and Antigravity are already installed there
+- No coding-agent experience needed
+- Intended for those who code. Current workshops are scientist focused but applicable to all coders.
+
+## Agentic coding at NOAA
+
+- At NOAA Fisheries, we have **GitHub Copilot** (suite of models), **USAI** (suite of models), **Antigravity** (Gemini only)
+- **Models:** most are approved; DeepSeek, Grok and a few others are not
+- **Our guidance** sets five practices: attribution, intent and expert review,
+  checking dependencies, sandboxing, and keeping credentials out
+
+::: {.takeaway}
+In the workshop, I will cover both how I implement the guidance but also practical tips on how to do code reviews, work reviews, and sandboxing.
+:::
+
+::: notes
+Two and a half minutes. My experience at NMFS so far. The guidance came to
+us by email. The five practices, in its words: include a disclosure
+statement; do not commit unreviewed code, and explain the why in comments;
+verify dependencies; sandbox the agent; keep credentials and telemetry
+under control. In the workshop I show how my setup meets each one, which
+parts are enforced by the tool and which are habits.
+:::
+

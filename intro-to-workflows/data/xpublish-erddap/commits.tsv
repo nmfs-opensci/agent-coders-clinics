@@ -1,0 +1,236 @@
+a1d138059aa865465d0c01eb558e143b778e511a	2026-09-15T21:42:33Z	2026-09-15T21:42:33Z	Eli Holmes	Prototype ERDDAP-compatible griddap router for Xpublish
+91db53dc3a2d6494a53d55382259e5944b0cdd14	2026-09-15T23:23:10Z	2026-09-15T23:23:10Z	Eli Holmes	Add CI workflow
+96bba159983d6d7602f6a724c07099ecad0ebc79	2026-09-15T23:25:50Z	2026-09-15T23:25:50Z	Eli Holmes	Pin the netCDF write engine to scipy
+9b3d9dcf4a3cd0cd418809d7916ea54228eb7a3f	2026-09-15T23:26:44Z	2026-09-15T23:26:44Z	Eli Holmes	Add CI and license badges to README
+8f315b8baf650645186f74ff54e15807a9433945	2026-09-15T23:49:24Z	2026-09-15T23:49:24Z	Eli Holmes	Refuse non-monotonic axes, as ERDDAP does
+7922ac617c00a3340a8ae7286e29b400817be6c1	2026-09-16T00:29:20Z	2026-09-16T00:29:20Z	Eli Holmes	Align repo with xpublish-community plugin conventions
+14d22c15a3f65e709bf9a7b24d616746620bd68c	2026-09-16T00:40:38Z	2026-09-16T00:40:38Z	Eli Holmes	Fix the rerddap CI job
+86af8812f74db87bf4d212721a581a4217c3fbb1	2026-09-16T00:47:26Z	2026-09-16T00:47:26Z	Eli Holmes	Actually run the client tests in CI
+a9bde44a1471a2f40bf82501885829c2bd42388e	2026-09-16T00:53:15Z	2026-09-16T00:53:15Z	Eli Holmes	Support .ncml, which erddapy >=3.2 needs for discovery
+3f60d3869dc0e4d402b447b58f6c2b0f93281e7d	2026-09-15T20:28:59-07:00	2026-09-15T20:28:59-07:00	Eli Holmes	Expand README with project motivation and goals
+b7b35f931a330513a1abfd945b50646a17acb849	2026-09-16T18:34:51Z	2026-09-16T18:34:51Z	Eli Holmes	Move session notes and handoff into this repo
+df9bae0887a0859a16a3ac57cd581809638940ee	2026-09-16T18:36:27Z	2026-09-16T18:36:27Z	Eli Holmes	Handoff: note ruff version drift after the hub restart
+1ca5278a034eacd27581e77af36f091e3f7d312b	2026-09-16T18:51:31Z	2026-09-16T18:51:31Z	Eli Holmes	Apply pre-commit fixes to README and fluxlint
+bea6b764f6930c2da29864aa312a01bc38825159	2026-09-16T19:40:57Z	2026-09-16T19:40:57Z	Eli Holmes	Stop advertising .dods; answer 501 with a pointer to #2
+bf1aef15e2c4427cb3c561f4792912f979ddf333	2026-09-16T19:41:46Z	2026-09-16T19:41:46Z	Eli Holmes	Add the #1 parity plan note
+f5a134fe5f0095910c56bc7fa9ef101727806303	2026-09-16T19:57:08Z	2026-09-16T19:57:08Z	Eli Holmes	Add parity tests against real ERDDAP servers (#1)
+c2b0134ef099612c3d4a258ec4b1f9f169d9abdb	2026-09-16T20:15:37Z	2026-09-16T20:15:37Z	Eli Holmes	Match ERDDAP on float32, global order, axis requests and ties
+7d13ba13d693a9c5beab89b5235a9470e796587a	2026-09-16T20:51:14Z	2026-09-16T20:51:14Z	Eli Holmes	Run the users' tutorials against xpublish-erddap (#1)
+54ddaf8f1735d1d9c4634c3634b3aed28b6676d1	2026-09-16T20:58:30Z	2026-09-16T20:58:30Z	Eli Holmes	List _FillValue and missing_value from .encoding (#1)
+0721893ba8b4474cb39afd2b838a6e14fe0681d9	2026-09-16T21:21:44Z	2026-09-16T21:21:44Z	Eli Holmes	Describe the subset in .nc downloads, as ERDDAP does (#1)
+eb732ae74d9fb220631d5328a7aeaf2c26472aa7	2026-09-16T21:38:20Z	2026-09-16T21:38:20Z	Eli Holmes	Match ERDDAP's info table, NcML, DAS numbers and data details (#1)
+f3ee1e4c2e770b3860cb3ee72555532e0627240a	2026-09-16T21:42:02Z	2026-09-16T21:42:02Z	Eli Holmes	Keep the store path in URLs we hand out; test a store-level mount (#1)
+22a1946adbe4496cf50336de603e67b95cc592a5	2026-09-16T22:10:39Z	2026-09-16T22:10:39Z	Eli Holmes	Address Copilot's review of #15
+bc5ec684e5165920da7058b21550d4dcb4bbe41c	2026-09-16T15:19:54-07:00	2026-09-16T15:19:54-07:00	Eli Holmes	Merge pull request #15 from eeholmes/verify-erddap-parity
+1188bda67b2b83338860319b03169140f24faa77	2026-09-16T22:22:42Z	2026-09-16T22:22:42Z	Eli Holmes	Handoff: #1 done; deployment model, parity notes, next threads
+54c74b32ce8b34c592772d75056eed48d3abb368	2026-09-16T22:26:07Z	2026-09-16T22:26:07Z	Eli Holmes	Handoff: #11 closed, task branch deleted
+bde422bbc42596312600c9564f58d6c2ed8ca3df	2026-09-16T22:28:27Z	2026-09-16T22:28:27Z	Eli Holmes	Handoff: trim; move environment details to notes/dev-environment.md
+02dee24fe2aa6649c922d4b82c53891920ef69a1	2026-10-05T17:14:35Z	2026-10-05T17:14:35Z	Eli Holmes	Add a Flux-like xpublish test server and client checks (#17 phase A)
+936becbdefa37e351fa10c4d964ef41576509f4b	2026-10-05T17:38:47Z	2026-10-05T17:38:47Z	Eli Holmes	Add a configurable maximum response size (#16)
+ed443b42a2dead20eacde94e5a5f854154ab9c8d	2026-10-05T14:14:41-07:00	2026-10-05T14:14:41-07:00	Eli Holmes	Merge pull request #21 from eeholmes/response-size-limit
+6184bc0a45f394003f2d64f78a6d8fbf4bed30fa	2026-10-05T21:14:56Z	2026-10-05T21:14:56Z	Eli Holmes	Merge remote-tracking branch 'origin/main' into aws-test-server
+23067955dcc90dda156e83419059ebd2909e133b	2026-10-05T21:18:22Z	2026-10-05T21:18:22Z	Eli Holmes	Deploy recipe for the AWS test server (#17 phase B)
+5767fe1961354f4a5a72065fda28e314c0707463	2026-10-05T21:19:19Z	2026-10-05T21:19:19Z	Eli Holmes	Keep the Arraylake key in SSM Parameter Store, not Secrets Manager
+9d405bf55f343a8d72b991cf67f553c4edbe93e0	2026-10-05T21:19:40Z	2026-10-05T21:19:40Z	Eli Holmes	deploy/aws: don't take the region from AWS_REGION
+aa3dc04201046a68050e10d661891dd85eb68d0d	2026-10-05T21:25:21Z	2026-10-05T21:25:21Z	Eli Holmes	Test server is live: collaborator instructions and phase B results (#17)
+3caf778a2836620896f99973635a4f95aa0c1e80	2026-10-05T14:58:12-07:00	2026-10-05T14:58:12-07:00	Eli Holmes	Merge pull request #20 from eeholmes/aws-test-server
+212aa34de6df7a9b1246845b36722d9ba29a9d71	2026-10-05T22:00:57Z	2026-10-05T22:00:57Z	Eli Holmes	Point the test server at main; update the handoff after #17
+8ba77295413e6bb8652c7ed2febdadc41f4c0a34	2026-10-05T15:04:29-07:00	2026-10-05T15:04:29-07:00	Eli Holmes	Merge pull request #22 from eeholmes/housekeeping-after-17
+2834afcfbd0293a4562519dc1e4b29c17198bfaf	2026-10-05T22:11:37Z	2026-10-05T22:11:37Z	Eli Holmes	Handoff before clearing: branches cleaned up, GitRef note
+a4b3e422d5a26b857e265c09197ecddccd0187ab	2026-10-05T15:12:35-07:00	2026-10-05T15:12:35-07:00	Eli Holmes	Merge pull request #23 from eeholmes/handoff-2026-10-05
+003d68bf164bbbed369f74a8fcf7a3e23db92043	2026-10-05T15:14:43-07:00	2026-10-05T15:14:43-07:00	Eli Holmes	Update README to simplify project description
+994ee0c82ae160b5be565a7e3bfb4022b7d4e934	2026-10-06T00:36:48Z	2026-10-06T00:36:48Z	Eli Holmes	Handoff: collaborator test kit (local only)
+49a0ef363cde5dc10a9e5e0d3ecfdbcf4310f092	2026-10-06T00:56:24Z	2026-10-06T00:56:24Z	Eli Holmes	Search: searchFor=all lists every dataset, as in ERDDAP (#19)
+c94b4a94399cdc8352fd82319677ac1f249187f1	2026-10-05T18:01:10-07:00	2026-10-05T18:01:10-07:00	Eli Holmes	Merge pull request #25 from eeholmes/handoff-2026-10-06
+fbbcde0c46000c8d91563976ec99e20e49bf6b05	2026-10-05T18:01:25-07:00	2026-10-05T18:01:25-07:00	Eli Holmes	Merge pull request #26 from eeholmes/search-for-all-19
+9b9fd5c593e33e1ca97eb3a012df95bf649cab3e	2026-10-06T01:12:30Z	2026-10-06T01:12:30Z	Eli Holmes	Test server: six more CEFI stores from Arraylake (#24)
+05a9010f54da9db3e8c8163c683a15d9f0013af9	2026-10-06T01:16:10Z	2026-10-06T01:16:10Z	Eli Holmes	Drop the native-grid (raw) CEFI stores
+7a62dd4de41dd41d268ea535ac21c991f5cb7010	2026-10-05T18:17:16-07:00	2026-10-05T18:17:16-07:00	Eli Holmes	Merge pull request #28 from eeholmes/more-datasets-24
+b2c6696142ba1d553d19eb31c5cbda2b9650eeda	2026-10-06T01:35:27Z	2026-10-06T01:35:27Z	Eli Holmes	Handoff: #19 and #24 shipped, server redeployed, notes
+49d568ca3712c4e3f51d2d624a5fffc82d374d91	2026-10-06T01:37:05Z	2026-10-06T01:37:05Z	Eli Holmes	Handoff: #19 closed, merged branches deleted
+5620de593d4d97685bd2e0a10d5ca89551101dd1	2026-10-05T18:37:22-07:00	2026-10-05T18:37:22-07:00	Eli Holmes	Merge pull request #30 from eeholmes/handoff-2026-10-06b
+0ab6a0cf59d23c068ab373d059cfc19133a749cd	2026-10-06T01:45:28Z	2026-10-06T01:45:28Z	Eli Holmes	Compare with the xpublish-community plugins (#29): report and plan
+39e2bb80c6170de6edbf9b62f40b24a80c647bac	2026-10-06T01:46:16Z	2026-10-06T01:46:16Z	Eli Holmes	Plugin comparison: Alex Kerney is EH's collaborator
+faaad6ab54fd4f75734172df4e5c04d4e5035182	2026-10-06T01:57:07Z	2026-10-06T01:57:07Z	Eli Holmes	Plan items opened as #32-#37; CoastWatch as a parity source
+3dc400b6347ebb59e01cfe69fd598268a599e142	2026-10-06T01:58:20Z	2026-10-06T01:58:20Z	Eli Holmes	Handoff: #29 done, PR #31
+62fce34610848dabc2cffa004e80d38b7176661e	2026-10-05T19:01:09-07:00	2026-10-05T19:01:09-07:00	Eli Holmes	Merge pull request #31 from eeholmes/compare-plugins-29
+31541f837db4e968cfd014591a7d13555708d5dc	2026-10-06T02:04:33Z	2026-10-06T02:04:33Z	Eli Holmes	Use the deps xpublish passes to app_router (#32)
+778ff34f01aff393edb56e1bc443192e440eed42	2026-10-05T19:08:21-07:00	2026-10-05T19:08:21-07:00	Eli Holmes	Merge pull request #38 from eeholmes/deps-32
+66a1cce5c68bd1e2462e11e952a539f6ef9bc6fd	2026-10-06T02:18:51Z	2026-10-06T02:18:51Z	Eli Holmes	Require xpublish>=0.5 and test the dependency floors in CI (#33)
+0b270dac003d54f3d32b19efe84bacf447249122	2026-10-06T02:23:59Z	2026-10-06T02:23:59Z	Eli Holmes	List the groups of a published DataTree in the catalog (#33)
+a376d953f3e05fc8f0f48db71de0043387cc874d	2026-10-05T19:33:25-07:00	2026-10-05T19:33:25-07:00	Eli Holmes	Merge pull request #39 from eeholmes/xpublish-05-33
+4a850f508b0d16f0fc971499bcf81ba2ac45989f	2026-10-06T02:37:35Z	2026-10-06T02:37:35Z	Eli Holmes	Test server: serve the ocean-icechunks stores whole, by group
+bb314811ab5f98a1d83aff37a4c8760ef40a8c83	2026-10-05T19:44:46-07:00	2026-10-05T19:44:46-07:00	Eli Holmes	Merge pull request #40 from eeholmes/test-server-groups
+4b4cacefcae2a2eb8aa2ecffd7dfec36aaec230d	2026-10-06T02:51:48Z	2026-10-06T02:51:48Z	Eli Holmes	Handoff: #32 and #33 done, test server at 22 datasets
+c6b58cd88e244b834032a0701551695357be6f77	2026-10-06T02:56:02Z	2026-10-06T02:56:02Z	Eli Holmes	Split app_router into module-level helpers (#34)
+1a600ccd648661a2dbaa9e79969be4a91bd1176e	2026-10-07T10:03:36-07:00	2026-10-07T10:03:36-07:00	Eli Holmes	Merge pull request #41 from eeholmes/handoff-2026-10-06-groups
+2b6b4feb4b65e790e0670c97e41ed82bbc6771c4	2026-10-07T10:20:26-07:00	2026-10-07T10:20:26-07:00	Eli Holmes	Merge pull request #42 from eeholmes/split-app-router-34
+ab0ad734ce38c28aa9d17070050807df0a4f3709	2026-10-07T17:31:19Z	2026-10-07T17:31:19Z	Eli Holmes	Add a per-dataset ERDDAP root (dataset_router) (#18)
+c06047aba9fec7206e9d7b6b5b1309731eb7e4f9	2026-10-07T17:42:55Z	2026-10-07T17:42:55Z	Eli Holmes	Note for hosts (docs/hosting.md) and a name_dataset setting (#18)
+7ac2e882036ca02794f0a7ccd58c34fc88bd654e	2026-10-07T10:55:26-07:00	2026-10-07T10:55:26-07:00	Eli Holmes	Merge pull request #43 from eeholmes/per-group-router-18
+be89b27c63c3452314b27b940236c855e361f299	2026-10-07T18:30:12Z	2026-10-07T18:30:12Z	Eli Holmes	Rebuild catalogs when the data's _xpublish_id changes (#3)
+2f5cec248ef732c76ba03c7d55b322e46858c4f5	2026-10-07T11:57:21-07:00	2026-10-07T11:57:21-07:00	Eli Holmes	Merge pull request #44 from eeholmes/catalog-cache-3
+da6770e0079e682dc0e91c723d012d0aa0a6aef3	2026-10-07T19:04:14Z	2026-10-07T19:04:14Z	Eli Holmes	CI: time limit on the rerddap job (#45)
+359b064ea462589e6ad1e27efc05e4d5391e29ce	2026-10-07T12:15:42-07:00	2026-10-07T12:15:42-07:00	Eli Holmes	Merge pull request #46 from eeholmes/ci-timeout-45
+b9b1ea77aec299cdfb8dd26132d54ae8e29a1b9c	2026-10-07T19:27:58Z	2026-10-07T19:27:58Z	Eli Holmes	ERDDAP's dataset table and searches, ported from its source (#27, #4)
+e29bb4304095444bf39ace1328114ebac03b8d85	2026-10-07T13:35:30-07:00	2026-10-07T13:35:30-07:00	Eli Holmes	Merge pull request #47 from eeholmes/search-parity-27-4
+af66e4a88c20851c0587f9ffc6c2671fb2d56b0f	2026-10-07T20:40:43Z	2026-10-07T20:40:43Z	Eli Holmes	Tooling to current xpublish-community practice (#35)
+39dd9b66a9b16672242bd374d50359ebce1bdd40	2026-10-07T20:40:43Z	2026-10-07T20:40:43Z	Eli Holmes	Apply line length 100 and the current ruff (#35)
+4fec3824f26a4ad44560549d7f15663c8b7de087	2026-10-07T13:46:21-07:00	2026-10-07T13:46:21-07:00	Eli Holmes	Merge pull request #48 from eeholmes/tooling-35
+b43b93f83351df1122390914b3fafcc0dfe897c2	2026-10-07T21:11:56Z	2026-10-07T21:11:56Z	Eli Holmes	Answer errors with ERDDAP's plain-text body (#36)
+1ea2888978222e1cf8cd91e206d89c3cddf652ce	2026-10-07T14:18:25-07:00	2026-10-07T14:18:25-07:00	Eli Holmes	Merge pull request #49 from eeholmes/error-bodies-36
+b3b816a71381c0c95dd356dad86df275402433ae	2026-10-07T21:39:28Z	2026-10-07T21:39:28Z	Eli Holmes	Handoff: 2026-10-07 (#18, #3, #27, #4, #34, #35, #36 shipped)
+b32994bd5c389b5ae66942ae3a9d8a9100b17d49	2026-10-07T14:49:18-07:00	2026-10-07T14:49:18-07:00	Eli Holmes	Merge pull request #51 from eeholmes/handoff-2026-10-07
+ee7f86ddd9bc3ded084e32869069767ca6456b71	2026-10-07T23:09:59Z	2026-10-07T23:09:59Z	Eli Holmes	Handoff: audit done (#50, #52); findings are #55-#72
+f5c5d670841e7e8b1b39486653f46be3cd40f71c	2026-10-07T23:14:20Z	2026-10-07T23:14:20Z	Eli Holmes	Repo hygiene from the #50 audit (#55)
+4aca9d1efd40491fa55f6c1835b0038274161549	2026-10-08T09:16:22-06:00	2026-10-08T09:16:22-06:00	Eli Holmes	Merge pull request #74 from eeholmes/hygiene-55
+b819e830d0039ea8230aa1bc1cdcfc83cf9bafa1	2026-10-08T15:18:31Z	2026-10-08T15:18:31Z	Eli Holmes	Server-wide catalog: skip a source that fails to open or build (#56)
+a4b40557973ef526a5023895d172a6bc1c5ceeb6	2026-10-08T09:53:27-06:00	2026-10-08T09:53:27-06:00	Eli Holmes	Merge pull request #75 from eeholmes/catalog-skip-bad-56
+88e93478148ae4b2c5679eef2642d8781f7c4889	2026-10-08T16:02:47Z	2026-10-08T16:02:47Z	Eli Holmes	Refuse coordinate values outside an axis, as ERDDAP does (#57)
+17e477f73efb6dd14440e7f3fe415da10ad057ac	2026-10-08T16:07:30Z	2026-10-08T16:07:30Z	Eli Holmes	Pre-commit formatting for the #57 tests
+f8de1821750d608d0b9f707df6419de87a6119e0	2026-10-08T16:28:33Z	2026-10-08T16:28:33Z	Eli Holmes	#57 review: float32 margins, no ns wrap, unreadable values are 400
+12b48aa394b3fae0d79500ebe4dd5c643a217940	2026-10-08T10:39:30-06:00	2026-10-08T10:39:30-06:00	Eli Holmes	Merge pull request #76 from eeholmes/axis-values-57
+cda625d50e7f5e0dfb05ef587ca763019d8f87f3	2026-10-08T16:52:26Z	2026-10-08T16:52:26Z	Eli Holmes	Parse time values and last the way ERDDAP does (#58)
+ad3775146d7c50daa5f167b8835bcb80cf9fee82	2026-10-08T11:00:50-06:00	2026-10-08T11:00:50-06:00	Eli Holmes	Merge pull request #77 from eeholmes/last-offsets-58
+b709f850b23470370116f77ca3a88f70cb02642d	2026-10-08T17:03:13Z	2026-10-08T17:03:13Z	Eli Holmes	Handoff: #55-#58 shipped; #78 opened; known differences updated
+1c41c8d93b8b530722529c368cd2d4aed777a48e	2026-10-08T17:05:10Z	2026-10-08T17:05:10Z	Eli Holmes	Merge main into handoff-audit-50
+1201e3bee73ca54fc88d2f32688870055cd372e6	2026-10-08T11:11:50-06:00	2026-10-08T11:11:50-06:00	Eli Holmes	Merge pull request #73 from eeholmes/handoff-audit-50
+0baf9f5f118f22c99e641a23bf9e7d88a1d3e0d4	2026-10-08T17:12:34Z	2026-10-08T17:12:34Z	Eli Holmes	Handoff: 2026-10-08 (#55-#58 shipped, #78 opened)
+5de53f0c9567e5c0c550e1a28404ce2ca123959d	2026-10-08T11:19:46-06:00	2026-10-08T11:19:46-06:00	Eli Holmes	Merge pull request #79 from eeholmes/handoff-2026-10-08
+3ee0f235f386439cf6f082da07b94b2ae140c4b9	2026-10-08T17:35:04Z	2026-10-08T17:35:04Z	Eli Holmes	Serve lat/lon/time axes under ERDDAP's names; make unsafe names safe (#59)
+f928540d503e850210c8420b575641d643e216eb	2026-10-08T11:43:52-06:00	2026-10-08T11:43:52-06:00	Eli Holmes	Merge pull request #80 from eeholmes/issue-59-erddap-axis-names
+9c5aa9b1a52fb5d1a81519f77d3761d01a98c2cd	2026-10-08T17:50:54Z	2026-10-08T17:50:54Z	Eli Holmes	Deploy checks: use ERDDAP's axis names after #59; record redeploy
+7d0c148acf4682214c6cdd3a51ab72a9a7fb6cf0	2026-10-08T11:56:08-06:00	2026-10-08T11:56:08-06:00	Eli Holmes	Merge pull request #81 from eeholmes/deploy-erddap-names
+0c8cd07f8a1265560d07d868241570706ae25898	2026-10-08T18:53:36Z	2026-10-08T18:53:36Z	Eli Holmes	Serve masked integer variables in their own type, as ERDDAP does (#78)
+0aa637c51d58b5972a6a78b5f6cec7e1f4369d13	2026-10-08T18:59:54Z	2026-10-08T18:59:54Z	Eli Holmes	Test #78 without zarr: build the store in memory
+1c3f6aca1a939fc0fda44fc5c50b92a548b0f6cb	2026-10-08T13:06:40-06:00	2026-10-08T13:06:40-06:00	Eli Holmes	Merge pull request #82 from eeholmes/issue-78-integer-fill-types
+760cc7745a2d93d4be3b38f8a3d8ac0e99608250	2026-10-08T19:31:12Z	2026-10-08T19:31:12Z	Eli Holmes	Serve int64, unsigned and packed variables as ERDDAP does (#64)
+c26d3eef73cd7b4357c285d6d8532f262512e91f	2026-10-08T19:31:55Z	2026-10-08T19:31:55Z	Eli Holmes	Notes: integer, unsigned and packed types (#64)
+90c874219fe4109b5c27a1dd8c8814183df3877f	2026-10-08T19:37:48Z	2026-10-08T19:37:48Z	Eli Holmes	Notes: trim the trailing blank line
+bbe53e0fc012151a17798f31fe001513cc60cb4e	2026-10-08T13:50:20-06:00	2026-10-08T13:50:20-06:00	Eli Holmes	Merge pull request #83 from eeholmes/issue-64-integer-types
+d3c497e28e218b99542a4ebd84cbd6730c662e06	2026-10-08T19:56:32Z	2026-10-08T19:56:32Z	Eli Holmes	Record the bbe53e0 redeploy (after #78, #64)
+ff2504944fdca628d60f749e10f43c2e146a5bd4	2026-10-08T14:01:39-06:00	2026-10-08T14:01:39-06:00	Eli Holmes	Merge pull request #84 from eeholmes/deploy-bbe53e0
+f68c9a4ed99c9f253b552f2b8a69606e9f2eb39b	2026-10-08T20:03:44Z	2026-10-08T20:03:44Z	Eli Holmes	Handoff: #78 and #64 shipped, redeploy, next is #60
+85f3764777a0d9c41740f70f3f65767886e872e3	2026-10-08T14:36:30-06:00	2026-10-08T14:36:30-06:00	Eli Holmes	Merge pull request #85 from eeholmes/handoff-2026-10-08b
+193d0f69994ee205fe039a3b6354cf3b3253d458	2026-10-08T21:03:04Z	2026-10-08T21:03:04Z	Eli Holmes	Serve cftime and timedelta axes; projected x/y are not lat/lon (#60)
+58ed701b9807297550b89ae72d7be43cc482cbab	2026-10-08T21:16:56Z	2026-10-08T21:16:56Z	Eli Holmes	Never change a time: refuse non-dates, convert real calendars by moment
+f1fbb60d4379fe0156c0f4065916b42678df4d1f	2026-10-08T21:24:54Z	2026-10-08T21:24:54Z	Eli Holmes	Format coverage times with numpy so years past 2262 work on pandas 2.2
+41ab6e1251afb6dc69651ad725c2e2a29634c107	2026-10-08T23:12:52Z	2026-10-08T23:12:52Z	Eli Holmes	Record EH's choice: derived globals follow EDDGrid (#60)
+4e6369a45057595af7926c214e141628ec22c102	2026-10-08T17:15:22-06:00	2026-10-08T17:15:22-06:00	Eli Holmes	Merge pull request #86 from eeholmes/issue-60-cftime-timedelta-xy
+6035bf8c33ee3f4dce2062552b7ef734064db024	2026-10-08T23:21:52Z	2026-10-08T23:21:52Z	Eli Holmes	Handoff: #60 shipped (PR #86), next is #61
+38ca2a575df99aac60c387adf2a2b5ac2858e1ce	2026-10-08T23:27:25Z	2026-10-08T23:27:25Z	Eli Holmes	Key per-dataset catalogs on the URL, and give cachey real sizes (#61)
+7a575c02a7f0a755246ab1d367de3697d799ce1f	2026-10-08T17:36:39-06:00	2026-10-08T17:36:39-06:00	Eli Holmes	Merge pull request #88 from eeholmes/issue-61-cache-key-on-url
+7bdaad28e51c1799a01df281ad97fea24d1679e6	2026-10-08T23:37:51Z	2026-10-08T23:37:51Z	Eli Holmes	Merge main into handoff branch
+2fe62776263d66c2881d3fc3ff2f115cf8e6c3ca	2026-10-08T23:37:58Z	2026-10-08T23:37:58Z	Eli Holmes	Handoff: #61 shipped (PR #88), next is #62
+7595eec0259ebbe0ade5328d4b5d85291716453f	2026-10-08T23:48:48Z	2026-10-08T23:48:48Z	Eli Holmes	Answer HEAD like GET; a data HEAD builds no body (#62)
+039eecccff80ce9a2a0ee0395ed4da62f54982cf	2026-10-08T23:57:54Z	2026-10-08T23:57:54Z	Eli Holmes	Serve a minimal info/{id}/index.html; document HEAD (#62)
+2fbc0f9e73ef6f9db564c5c53b6651c11682cc6a	2026-10-08T18:05:43-06:00	2026-10-08T18:05:43-06:00	Eli Holmes	Merge pull request #89 from eeholmes/issue-62-head-requests
+cbad465219e064c7d9d6e7d56ec31c4e7756c0be	2026-10-09T00:06:46Z	2026-10-09T00:06:46Z	Eli Holmes	Merge branch 'main' into handoff-2026-10-08c
+23e0a846d1009e4414b6588c574772d686cf1c37	2026-10-09T00:06:46Z	2026-10-09T00:06:46Z	Eli Holmes	Handoff: #62 shipped (PR #89), next is #63
+5c7e2d2b790c4246dbf9696e017ce5ea0a0f61a4	2026-10-09T00:24:07Z	2026-10-09T00:24:07Z	Eli Holmes	Hosting doc: proxy headers, gzip, CORS, async hosts, numbers (#65)
+dcc7a2c31522654b2895888429d99d4d94ecfc19	2026-10-09T00:24:09Z	2026-10-09T00:24:09Z	Eli Holmes	Give max_response_mb a finite default of 500 MB (#63)
+6fbb97373868188228e63c8a0e29333237ba9939	2026-10-09T00:43:16Z	2026-10-09T00:43:16Z	Eli Holmes	Test the client calls found working in the #52 audit (#67)
+4c1e406a9c9f8a20404bc1a08f3cf5675eb86701	2026-10-09T00:48:20Z	2026-10-09T00:48:20Z	Eli Holmes	Skip the erddapy xarray engine test where the backend cannot load (#67)
+3a01441d3ab3f36a5a29ef8ebd40f027d5c0aa54	2026-10-09T00:49:22Z	2026-10-09T00:49:22Z	Eli Holmes	Packaging for PyPI: SPDX license, URLs, authors, extras, README links (#66)
+8ca2cb1aae7fec9d6c44d18dd032c346e2e63394	2026-10-09T03:24:20Z	2026-10-09T03:24:20Z	Eli Holmes	Author email; declare fastapi, which we import directly (#66)
+2ec10b33f7b455246a744e4e00564585be57f05b	2026-10-09T03:24:26Z	2026-10-09T03:24:31Z	Eli Holmes	README: rewrap the install paragraph
+8bec8f4ade7ed33e379b6b5db02919ee1fbd5efa	2026-10-08T21:31:44-06:00	2026-10-08T21:31:44-06:00	Eli Holmes	Merge pull request #90 from eeholmes/issue-63-default-limit
+27c13180d7866f7a454a9659af7ba819cd1026b3	2026-10-08T21:31:48-06:00	2026-10-08T21:31:48-06:00	Eli Holmes	Merge pull request #91 from eeholmes/issue-65-hosting-doc
+c309d5933d0b17bf3528298fb0b69caaeb0e43fb	2026-10-08T21:31:51-06:00	2026-10-08T21:31:51-06:00	Eli Holmes	Merge pull request #92 from eeholmes/issue-67-client-tests
+19cacc41564cc0837ebca246417bafdf33b5907f	2026-10-08T21:31:55-06:00	2026-10-08T21:31:55-06:00	Eli Holmes	Merge pull request #93 from eeholmes/issue-66-packaging
+26128e9922a0e7e84e1a92a4d8aa98dc0f1f4c4a	2026-10-09T03:33:03Z	2026-10-09T03:33:03Z	Eli Holmes	Merge remote-tracking branch 'origin/main' into handoff-2026-10-08c
+9b6b6994b9a8b4c0f71b0af17aa046deb2c8e5b8	2026-10-09T03:33:29Z	2026-10-09T03:33:29Z	Eli Holmes	Handoff: #63, #65, #66, #67 shipped (PRs #90-#93)
+21e81441c76084f556c2ed573c4826f11032c2a9	2026-10-08T21:40:21-06:00	2026-10-08T21:40:21-06:00	Eli Holmes	Merge pull request #87 from eeholmes/handoff-2026-10-08c
+0eeb5a3d1d13ff6df1aaa827940ed8c1bf5040e4	2026-10-09T03:53:39Z	2026-10-09T03:53:39Z	Eli Holmes	Add /erddap/categorize/ endpoints (#5)
+737e87e6c9fd60a9f50df41532e0d73231f46b80	2026-10-09T03:55:58Z	2026-10-09T03:55:58Z	Eli Holmes	Serve a source's calendar and coordinates attributes (part of #71)
+bc1e3f7bb1dbd8a03b058fc264f4846963f5c744	2026-10-09T03:56:50Z	2026-10-09T03:56:50Z	Eli Holmes	Fix categorize test for inferred axis categories
+70c848363caf7281f841ebdff45a75b31dd5cdd1	2026-10-09T03:58:25Z	2026-10-09T03:58:25Z	Eli Holmes	Info writes onlyValue for a one-value axis (part of #71)
+0b70e64bdac4553a6454ec82309b74fc6c2b888b	2026-10-09T04:01:13Z	2026-10-09T04:01:13Z	Eli Holmes	Add four coastwatch.noaa.gov parity cases (#68)
+b7b75de92cc4773c5cb45cb9bacfad951cd0ebd4	2026-10-09T04:01:04Z	2026-10-09T04:01:15Z	Eli Holmes	Axis-only .nc drops the coverage of axes not asked for (part of #71)
+dff34a72c15af1edb645eebf3b2a0bd3f12d884c	2026-10-09T04:02:43Z	2026-10-09T04:02:43Z	Eli Holmes	Axis-only csv pads shorter numeric columns with NaN (part of #71)
+f351ad064cf13536a6cb3e6c2aee619b72d3b0ec	2026-10-09T04:03:52Z	2026-10-09T04:03:52Z	Eli Holmes	.json writes null for infinite numbers (part of #71)
+5c653f6642a6e556cacef6b5eed5ca3c8ce29df6	2026-10-09T04:05:08Z	2026-10-09T04:05:08Z	Eli Holmes	Test that NcML escapes % as &#37; (part of #71)
+0d4922df1ed8a2e5a3221149830a1fd447edeb0a	2026-10-09T04:05:16Z	2026-10-09T04:05:16Z	Eli Holmes	Document the categorize route parameters in hosting.md (#5)
+b8d59ae0d4b6b9f42575d012ec7dca954133e3eb	2026-10-09T04:29:14Z	2026-10-09T04:29:14Z	Eli Holmes	Empty start or stop is a 400; a fractional stride is rounded (part of #71)
+6647da4d25bdfc03489f934ff09a75fc195fcdea	2026-10-09T04:31:05Z	2026-10-09T04:31:05Z	Eli Holmes	Serve &.jsonp=name on .json and info/{id}/index.json (part of #71)
+b21ed2aab6d0e02b9727341f28ba4781b75ccefe	2026-10-09T04:33:09Z	2026-10-09T04:33:09Z	Eli Holmes	Cut a griddap query at its first & and require . after it (part of #71)
+a53bcb6187eec4fffc1dbc9e19a4b96628399d7a	2026-10-09T04:34:38Z	2026-10-09T04:34:38Z	Eli Holmes	Parse a griddap query as ERDDAP does: refuse stray text, repeats and mixes (part of #71)
+0cc09dcc5180053030bd0eec9c4eef8816a378f4	2026-10-09T04:35:22Z	2026-10-09T04:35:22Z	Eli Holmes	Record #71's kept differences, and time_precision as one (part of #71)
+3b9ea93d2ad6339506a52434bb9facdb689f2e3b	2026-10-08T22:52:42-06:00	2026-10-08T22:52:42-06:00	Eli Holmes	Merge pull request #96 from eeholmes/issue-68-parity-cases
+0298b9b149907161925385c7aed4fb2b50c8637d	2026-10-08T22:53:31-06:00	2026-10-08T22:53:31-06:00	Eli Holmes	Merge pull request #95 from eeholmes/issue-5-categorize
+e909ce08742e0a868d88b2927a84bce66ff4a4fb	2026-10-09T04:53:59Z	2026-10-09T04:53:59Z	Eli Holmes	Merge remote-tracking branch 'origin/main' into issue-71-erddap-differences
+283f626e31687ae71c71690b1517680f787d8f3d	2026-10-09T04:56:09Z	2026-10-09T04:56:09Z	Eli Holmes	Keep a source's own calendar and coordinates in parity snapshots (#71, #68)
+1ad08393124162045a58576bd3a01ca675c3a89f	2026-10-08T23:01:34-06:00	2026-10-08T23:01:34-06:00	Eli Holmes	Merge pull request #94 from eeholmes/issue-71-erddap-differences
+67498c3c8b96ddcf00f9b964a28fc0bff41a74a4	2026-10-09T05:02:14Z	2026-10-09T05:02:14Z	Eli Holmes	Handoff: #5, #68, #71 shipped (PRs #94-#96)
+dcf1875c9398639d25bd0e67466afcc46a6937eb	2026-10-09T09:28:26-06:00	2026-10-09T09:28:26-06:00	Eli Holmes	Merge pull request #97 from eeholmes/handoff-2026-10-09
+38a6ffa4645e81de7d3875e77da3070f0f297654	2026-10-09T15:32:11Z	2026-10-09T15:32:11Z	Eli Holmes	README: tabledap is in scope as a future extension (#7)
+b7b9bfd9c2bb97ee0a4d1dfcea105745bf4b1304	2026-10-09T15:34:12Z	2026-10-09T15:34:12Z	Eli Holmes	Refuse convert/* as an ERDDAP with converters off (#70)
+b321a0b43ce687c196785606f5a46263712b3700	2026-10-09T15:36:31Z	2026-10-09T15:36:31Z	Eli Holmes	ruff format (#70)
+8769d9eb7f16b5a9b39dc58a51bb7059158a3118	2026-10-09T09:43:11-06:00	2026-10-09T09:43:11-06:00	Eli Holmes	Merge pull request #100 from eeholmes/issue-7-tabledap-decision
+ad9866ea693808faf9c5b0a17343755828df65cb	2026-10-09T09:43:15-06:00	2026-10-09T09:43:15-06:00	Eli Holmes	Merge pull request #101 from eeholmes/issue-70-convert-refusal
+fe0314734d50db624247ea0e705aa18251dbe8cb	2026-10-09T15:49:57Z	2026-10-09T15:49:57Z	Eli Holmes	Handoff: #7, #70 done; #14 and #54 moved; future label
+445b39c20c5be179762c0441079628921c64d091	2026-10-09T15:53:45Z	2026-10-09T15:53:45Z	Eli Holmes	Handoff: time_precision no, release after the move, next plan
+b16cbad76798c8caed3d6e1bfd8332354ff53e66	2026-10-09T10:00:46-06:00	2026-10-09T10:00:46-06:00	Eli Holmes	Merge pull request #102 from eeholmes/handoff-2026-10-09b
+2898efeda4581c92020ec7a7118772a8f762abcb	2026-10-09T16:04:31Z	2026-10-09T16:04:31Z	Eli Holmes	Say plainly that the server does not authenticate callers
+6f647da5e9629731a42a633c7264cc9c1030be40	2026-10-09T16:12:45Z	2026-10-09T16:12:45Z	Eli Holmes	CI: test the erddapy-using tests against erddapy 3.1.0
+e19e915b0e319fd507934591cbec2540d8a52252	2026-10-09T17:19:12Z	2026-10-09T17:19:12Z	Eli Holmes	README: list the client versions CI tests
+2e632d7a2af31dc6c16262ae4f0d4b175995cf0d	2026-10-09T17:36:47Z	2026-10-09T17:36:47Z	Eli Holmes	Serve .dods (OPeNDAP binary), with an encoder ported from opendap-protocol
+8a4fc1c56a136cb4f969abe548edb7720106ec33	2026-10-09T13:35:13-06:00	2026-10-09T13:35:13-06:00	Eli Holmes	Merge pull request #104 from eeholmes/issue-10-erddapy-3.1-ci
+7bbb2d9b7161854330a221ea3a61a7e222348acd	2026-10-09T13:35:39-06:00	2026-10-09T13:35:39-06:00	Eli Holmes	Merge pull request #103 from eeholmes/issue-8-auth-statement
+8e76229e2c153a93aec9e054825da80495b5a0ac	2026-10-09T13:39:18-06:00	2026-10-09T13:39:18-06:00	Eli Holmes	Merge pull request #106 from eeholmes/issue-2-dods
+c9bd7df37b5c5e146a9b66ac497fcfa252473ad0	2026-10-09T19:42:17Z	2026-10-09T19:42:17Z	Eli Holmes	Handoff: #2, #8, #10 shipped; #69 next
+7d64b8762dadce787ab52b99bb62595a86385633	2026-10-09T13:49:07-06:00	2026-10-09T13:49:07-06:00	Eli Holmes	Merge pull request #107 from eeholmes/handoff-2026-10-09c
+41032a326b392d21babc2255c35054f0bc8379ed	2026-10-09T20:04:52Z	2026-10-09T20:04:52Z	Eli Holmes	Server-wide root: check one source per data request, all at most every 10 s (#69)
+4d9af72a2ebbff7d79d527b12c36d49ea95ef9c7	2026-10-09T20:08:54Z	2026-10-09T20:08:54Z	Eli Holmes	Docs and benchmark for the server-wide root's checking (#69)
+d10b09017709a3bef034a15592a9727200881135	2026-10-09T20:12:35Z	2026-10-09T20:12:35Z	Eli Holmes	Note EH's confirmation of the 10 s catalog_check_s default (#69)
+ba31ab6d02416833f645260f7344eb0527786848	2026-10-09T14:18:17-06:00	2026-10-09T14:18:17-06:00	Eli Holmes	Merge pull request #108 from eeholmes/issue-69-server-catalog-cost
+d4a29aed1d240064ea06f7e9f1c3c36b8ba2173c	2026-10-09T20:22:19Z	2026-10-09T20:22:19Z	Eli Holmes	Handoff: #69 shipped, test server redeployed to ba31ab6
+c056b8116cb26935fae3268fa11b37db6ef63a93	2026-10-09T14:27:12-06:00	2026-10-09T14:27:12-06:00	Eli Holmes	Merge pull request #109 from eeholmes/handoff-2026-10-09d
+a2ed8d2a95818837c1acaee3459b0a15546f4fe4	2026-10-09T20:30:03Z	2026-10-09T20:30:03Z	Eli Holmes	Notes: test-suite review before the move (#110)
+af5b993bfcdb8bc3cf61519cd408c4d596c0e05f	2026-10-09T20:31:41Z	2026-10-09T20:31:41Z	Eli Holmes	Handoff: test-suite review issues #110-#114
+d9690a236ac3ea8aa44acfdf7eb6e645662523ed	2026-10-09T20:42:18Z	2026-10-09T20:42:18Z	Eli Holmes	Notes: reword for codespell
+14117a5791102a605fd3f851bfd619d6d045c66e	2026-10-09T14:49:32-06:00	2026-10-09T14:49:32-06:00	Eli Holmes	Merge pull request #115 from eeholmes/test-audit-notes
+67f109693b307aef9f0b0f0b7204525dd9c264ae	2026-10-09T20:57:40Z	2026-10-09T20:57:40Z	Eli Holmes	Fix tests that cannot fail, and the erddapy-3-1 file selection (#111)
+5a2fd61665fdc241c326b0fefc21c49861596be5	2026-10-09T21:01:41Z	2026-10-09T21:01:41Z	Eli Holmes	Prune test_erddap_grammar.py (#113)
+f5c06ae02a43501d55bb3194be7af882d0e3c3c8	2026-10-09T21:01:46Z	2026-10-09T21:01:46Z	Eli Holmes	Prune test_constraints.py (#113)
+3fdf7fbcdda56ee511a819be3d0eb92d8919b92c	2026-10-09T21:01:47Z	2026-10-09T21:01:47Z	Eli Holmes	Tidy test wording and move the benchmark before the move (#114)
+956da72d6a901d754fbab088064c44c8852c95ee	2026-10-09T21:02:09Z	2026-10-09T21:02:09Z	Eli Holmes	Tests: one server per session, quick limit test, no run-time skips (#112)
+a2c77e908ff6c31e85ee17598972769a9243ac1a	2026-10-09T21:02:43Z	2026-10-09T21:02:43Z	Eli Holmes	Prune test_api.py (#113)
+086214aa7c80abbc2dbe26485ec28196f8e938b9	2026-10-09T21:04:37Z	2026-10-09T21:04:37Z	Eli Holmes	Prune test_head.py (#113)
+2a3aca71ef1022fce4551a2a1d378ac99f01490f	2026-10-09T21:04:38Z	2026-10-09T21:04:38Z	Eli Holmes	Prune test_dods.py (#113)
+9664b7b32cb2ae60d993bbcc998cb30fe0924b9d	2026-10-09T21:04:39Z	2026-10-09T21:04:39Z	Eli Holmes	Prune test_search.py (#113)
+55d47dcf77a9e33bcb86089ae3f117e1e2841d01	2026-10-09T21:04:40Z	2026-10-09T21:04:40Z	Eli Holmes	Prune test_formats.py (#113)
+1bc513c658ba4a7a84aeecba91aa65a17e33cd45	2026-10-09T21:04:41Z	2026-10-09T21:04:41Z	Eli Holmes	Prune test_limits.py (#113)
+312f97f9c36ce5f253a94b890f12798ab990587a	2026-10-09T21:05:38Z	2026-10-09T21:05:38Z	Eli Holmes	Prune test_time_axes.py (#113)
+1b8e8fb7cb6e4ea7ddc6145cf415bc12761ac401	2026-10-09T21:05:39Z	2026-10-09T21:05:39Z	Eli Holmes	Prune test_convert.py (#113)
+e9196f39b3e79bcc8bdfb0dd1917c9f5e5b0a176	2026-10-09T21:05:40Z	2026-10-09T21:05:40Z	Eli Holmes	Prune test_names.py (#113)
+9f1617be6d9d6870b708778788f9044f0d0f55fd	2026-10-09T21:07:11Z	2026-10-09T21:07:11Z	Eli Holmes	Prune test_javaparse.py (#113)
+c53c67018f20c1db6f6ec8b284fc0650f322d7d8	2026-10-09T21:07:12Z	2026-10-09T21:07:12Z	Eli Holmes	Prune test_server.py (#113)
+6799daedee64dd20b47655c775054a51d24b6e9b	2026-10-09T21:07:13Z	2026-10-09T21:07:13Z	Eli Holmes	Prune test_tutorials.py (#113)
+1074e7cef37cd0b4a1e4c5bad43fbe2821e781dc	2026-10-09T21:07:14Z	2026-10-09T21:07:14Z	Eli Holmes	Prune test_categorize.py (#113)
+a20aa45a2ecea1d1d1ef38e49632c173f7375bf6	2026-10-09T17:24:37-06:00	2026-10-09T17:24:37-06:00	Eli Holmes	Merge pull request #116 from eeholmes/issue-111-test-fixes
+8ab6180f21b279a88688c220803f2ff940d8b098	2026-10-09T17:24:42-06:00	2026-10-09T17:24:42-06:00	Eli Holmes	Merge pull request #118 from eeholmes/issue-112-test-speed
+e78b94cf831e51aa097d47cc07bd82108374d3b7	2026-10-09T17:24:47-06:00	2026-10-09T17:24:47-06:00	Eli Holmes	Merge pull request #119 from eeholmes/issue-113-prune-tests
+17976b7b309ed3638a38a1f837a28f2ecb65c799	2026-10-09T17:24:51-06:00	2026-10-09T17:24:51-06:00	Eli Holmes	Merge pull request #117 from eeholmes/issue-114-tidy-wording
+fe639b20d1af29a562b9e7ce023b6ff93ef10e66	2026-10-09T23:38:47Z	2026-10-09T23:38:47Z	Eli Holmes	Make the max_response_mb=None test able to fail
+64ceaa2b513a2585c34cc92dd6288dc2d59d8446	2026-10-09T17:49:57-06:00	2026-10-09T17:49:57-06:00	Eli Holmes	Merge pull request #120 from eeholmes/fix-none-limit-test
+0bd53fd33efa46299ebf889d903d29ba91be9dd2	2026-10-09T23:56:01Z	2026-10-09T23:56:01Z	Eli Holmes	Handoff: test-suite review #110-#114 shipped
+42aa3986f14ea4a5e80c313ea4daee3201ed28c4	2026-10-09T17:59:32-06:00	2026-10-09T17:59:32-06:00	Eli Holmes	Merge pull request #121 from eeholmes/handoff-2026-10-09e
+3453c7fe5158acc3c92671c0f773dadd9f4d9f42	2026-10-13T20:26:21Z	2026-10-13T20:26:21Z	renovate[bot]	Add renovate.json
+78e341407dcfed0111aeead06a79c601d29526b4	2026-10-13T20:37:54Z	2026-10-13T20:37:54Z	Eli Holmes	Point repo URLs at xpublish-community
+532219dc5d7fd7fd5f34f80db24ab8100deca7f0	2026-10-13T20:42:20Z	2026-10-13T20:42:20Z	Eli Holmes	Pass CODECOV_TOKEN to the Codecov upload step
+7297110a24cc91459db60fedbc1cf746d3a2d55a	2026-10-13T16:44:07-04:00	2026-10-13T16:44:07-04:00	Eli Holmes	Merge pull request #123 from xpublish-community/update-repo-urls
+4ec7747b7620877538390b5933e09eb783467142	2026-10-13T20:45:07Z	2026-10-13T20:45:07Z	Eli Holmes	Keep renovate.json out of the sdist
+93dbb98ddde72afac0982cf878a7a64177a5fdb4	2026-10-13T20:50:00Z	2026-10-13T20:50:00Z	Eli Holmes	Say why the Codecov token is kept
+ee679c20bff541f2380cf9ba906b11bf76f050c9	2026-10-13T17:19:44-04:00	2026-10-13T17:19:44-04:00	Eli Holmes	Merge pull request #124 from xpublish-community/issue-72-codecov
+5de4206c778a9e23c8a5a4f3d7f2cc84cb4ace0a	2026-10-13T17:20:54-04:00	2026-10-13T17:20:54-04:00	Eli Holmes	Merge pull request #122 from xpublish-community/renovate/configure
+96710ce32aeec2ded78e7df396fed2ebd37376b6	2026-10-13T21:21:46Z	2026-10-13T21:21:46Z	Eli Holmes	README: say what is stable before the first release
+8cba1bd5874951db9c6f962581d44e65a5b2f12a	2026-10-13T20:04:11-04:00	2026-10-13T20:04:11-04:00	Eli Holmes	Merge pull request #125 from xpublish-community/issue-37-readme-stability
+2b387e6c074676717fc8eb01dc8a0e1668a9902b	2026-10-14T00:08:09Z	2026-10-14T00:08:09Z	Eli Holmes	Mark the package Beta for the 0.1.0 release
+d2e3c24823cd137caa1c01fd7ec178d7edb551ba	2026-10-13T20:14:27-04:00	2026-10-13T20:14:27-04:00	Eli Holmes	Merge pull request #126 from xpublish-community/release-0.1.0-beta
+ed4009e9a35ae27454e3f7bdccef6b553e2ecea4	2026-10-14T00:41:13Z	2026-10-14T00:41:13Z	Eli Holmes	README: PyPI badge; install text after the first release
+e110ff9a7ae464e29d01467ef165fb4cf4da53d0	2026-10-14T00:54:59Z	2026-10-14T00:54:59Z	Eli Holmes	Handoff: transfer, CI changes and the 0.1.0 release
+0beb2575f1820bb7301a37adcc7c134d6a175536	2026-10-14T00:59:46Z	2026-10-14T00:59:46Z	Eli Holmes	Handoff: next release uses a bare tag
+edaf0589543ca9b83150d306b728618c3f13d1d0	2026-10-13T21:00:37-04:00	2026-10-13T21:00:37-04:00	Eli Holmes	Merge pull request #127 from xpublish-community/readme-pypi-badge
+fbcdbc6350476936ad6fdee8bf02128b0e272fc9	2026-10-14T01:08:42Z	2026-10-14T01:08:42Z	Eli Holmes	Handoff: #127 merged, xpublish ecosystem PR opened
+b85ca5fb54da9fa6cbca5584d188ebad42c364ea	2026-10-13T21:15:41-04:00	2026-10-13T21:15:41-04:00	Eli Holmes	Merge pull request #128 from xpublish-community/handoff-2026-10-14

@@ -1,0 +1,40 @@
+# Publish every workshop site in this repo to GitHub Pages, one folder each:
+# any top-level folder with a _quarto.yml is rendered and served at
+# /<folder>/, and a plain index.html at the root links to them.
+# One workflow for all workshops on purpose: a Pages deploy replaces the
+# whole site, so a separate workflow per workshop would erase the others.
+# Needs Settings → Pages → Source: GitHub Actions. This replaced the old
+# branch-built Pages (README and docs/*.md), which Eli retired 2026-12-17.
+# Figures are committed PNGs; this job does not run scripts/fig_*.py.
+name: workshop sites
+on:
+  push:
+    branches: [main]   # every push to main: a render is cheap, and a path list would miss files
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Render each workshop and write the root index
+        run: bash .github/workflows/build-sites.sh
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

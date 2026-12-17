@@ -1,0 +1,15 @@
+# Every file in slides/ is a deck in the talk-revealjs format
+# (eeholmes/quarto-talk-template, installed in ../_extensions/eeholmes/talk).
+format: talk-revealjs
+kicker: "Intro to agentic workflows · NOAA Fisheries"
+author:
+  - name: Eli Holmes
+    affiliations:
+      - name: NOAA Fisheries
+repo: "github.com/nmfs-opensci/agent-coders-clinics"
+# Figure captions link to code under this folder, not the repo root.
+code-base-url: "https://github.com/nmfs-opensci/agent-coders-clinics/blob/main/intro-to-workflows/"
+footer: "[⌂ Workshop home](../index.html) · {{< meta title >}}"
+headings: sans
+date-format: "D MMMM YYYY"
+css: slides.css

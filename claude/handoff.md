@@ -5,7 +5,10 @@
 Repo for the agent-coders team, Openscapes Champions cohort 2026
 (`nmfs-opensci/agent-coders-clinics`). CC0 licensed. Agent instructions live in
 `AGENTS.md`; `CLAUDE.md` only imports it. `main` has the LiteLLM gateway
-(PR #2, merged 2026-09-25).
+(PR #2, merged 2026-09-25) and, since 2026-12-17, the first workshop site.
+
+**The repo's direction (Eli, 2026-12-17):** it will hold several workshops,
+one top-level folder each. Eli did not end up using the LiteLLM service.
 
 ## Remind Eli at the start of the next session
 
@@ -18,6 +21,22 @@ Remove this section once it is done. (The auto mode line was decided
 into `claude-tester`, which is being retired.)
 
 ## Working on
+
+- **Workshops, published to GitHub Pages** (PR #20, merged 2026-12-17).
+  `.github/workflows/pages.yml` + `build-sites.sh` render every top-level
+  folder with a `_quarto.yml` to `/<folder>/` and write a root index; one
+  workflow on purpose (a Pages deploy replaces the whole site). Pages source
+  is "GitHub Actions"; the old branch-built pages (README, `docs/*.md`) are
+  retired. Live: https://nmfs-opensci.github.io/agent-coders-clinics/
+- **`intro-to-workflows/`, "Intro to agentic workflows"** (2-h workshop:
+  lectures, then hands-on on the JupyterHub). Done: the 10-minute pitch,
+  `slides/00-pitch.qmd`, 7 slides, edited by Eli, with the HYCOM and
+  xpublish-erddap examples (#18, closed). Not started: the lectures (Eli's
+  plan is on the pitch's "Workshop plan" slide) and the hands-on tool.
+  State, brief, evidence ledger, examples and preview command:
+  `intro-to-workflows/NOTES.md`; the xpublish-erddap analysis and Eli's
+  account of each phase: `intro-to-workflows/notes/example-xpublish-erddap.md`.
+  Source material: `~/2026-ioos-hackathon` (read only).
 
 - **LiteLLM gateway for coding tools on Bedrock** — prototype done (issue #1
   closed), running at `https://18.227.15.211.sslip.io` with per-person keys and

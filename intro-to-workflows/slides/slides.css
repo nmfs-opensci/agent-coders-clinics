@@ -10,3 +10,13 @@
 /* Show the footer (with its Home link) on the title slide too; the talk
    theme hides it there. */
 .reveal-viewport.talk-titlepage .reveal .footer { display: block !important; }
+
+/* Columns with breathing room between them (add .spaced to .columns). */
+.reveal .columns.spaced { display: flex; gap: 3%; }
+
+/* A column set off with a border, e.g. the one the slide argues for. */
+.reveal .column.boxed {
+  border: 2px solid currentColor;
+  border-radius: 8px;
+  padding: 0.3em 0.6em;
+}

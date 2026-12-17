@@ -73,8 +73,11 @@ ledger, figure table, open items. Started 2026-12-16.
 - Hands-on: on the NMFS Openscapes JupyterHub (Claude Code, OpenCode, Codex,
   Antigravity installed). Which tool is TBD until Eli learns what
   participants have access to.
-- Pages: needs Settings → Pages → Source "GitHub Actions" before the site
-  publishes.
+- Pages: one workflow for all workshops, `.github/workflows/pages.yml`
+  (with `build-sites.sh`): each top-level folder with a `_quarto.yml` is
+  served at `/<folder>/`, with a root index linking them. Needs Settings →
+  Pages → Source "GitHub Actions". This retires the old branch-built Pages
+  (README and `docs/*.md` rendered by GitHub), Eli's choice 2026-12-17.
 
 ## Pitch deck status (2026-12-16)
 

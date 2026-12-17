@@ -79,7 +79,12 @@ ledger, figure table, open items. Started 2026-12-16.
   Pages → Source "GitHub Actions". This retires the old branch-built Pages
   (README and `docs/*.md` rendered by GitHub), Eli's choice 2026-12-17.
 
-## Pitch deck status (2026-12-16)
+## Pitch deck status (complete, 2026-12-17)
+
+Eli called the pitch complete on 2026-12-17 (PR #22: spaced columns and a
+boxed "Agentic workflow" column on the harness slide, via the reusable
+`.spaced` / `.boxed` classes in `slides.css`; "Workshop plan" renamed
+"Workshop topics"). Details as of 2026-12-16 below.
 
 `slides/00-pitch.qmd`, 7 slides: title, model vs harness, xpublish-erddap example (a `.visual`
 slide with the phase timeline), HYCOM example (kept after it by Eli,

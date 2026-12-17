@@ -28,10 +28,15 @@ into `claude-tester`, which is being retired.)
   workflow on purpose (a Pages deploy replaces the whole site). Pages source
   is "GitHub Actions"; the old branch-built pages (README, `docs/*.md`) are
   retired. Live: https://nmfs-opensci.github.io/agent-coders-clinics/
+  Every push to `main` re-renders all workshops (~1 min a run); kept that way
+  on purpose (Eli, 2026-12-17). If builds get slow: `freeze: auto` for any
+  workshop that executes code, or cache each workshop's render by folder
+  hash. Notebooks (`.ipynb`) render from their saved outputs, so commit them
+  run; they cost nothing extra unless execution is turned on.
 - **`intro-to-workflows/`, "Intro to agentic workflows"** (2-h workshop:
-  lectures, then hands-on on the JupyterHub). Done: the 10-minute pitch,
-  `slides/00-pitch.qmd`, 7 slides, edited by Eli, with the HYCOM and
-  xpublish-erddap examples (#18, closed). Not started: the lectures (Eli's
+  lectures, then hands-on on the JupyterHub). **Pitch complete** (Eli,
+  2026-12-17; last changes PR #22): `slides/00-pitch.qmd`, 7 slides, with
+  the HYCOM and xpublish-erddap examples (#18, closed). Not started: the lectures (Eli's
   plan is on the pitch's "Workshop topics" slide) and the hands-on tool.
   State, brief, evidence ledger, examples and preview command:
   `intro-to-workflows/NOTES.md`; the xpublish-erddap analysis and Eli's
